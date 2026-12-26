@@ -94,7 +94,8 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
     return clamp((e.imp == null ? 10 : e.imp) / 100, 0, 1);
   };
   function nodeRadius(e) {
-    return 2.1 + 8.6 * Math.pow(impOf(e), 0.85);
+    // a steep curve: top names are big, minor names are small (about 9x from the smallest to Zeus)
+    return 1.5 + 12.5 * Math.pow(impOf(e), 1.3);
   }
   function radiusScale2D(k) {
     return clamp(0.72 + k * 0.55, 0.72, 1.55);
@@ -752,6 +753,21 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
   function maxLabelsFor(budget) {
     return Math.min(80, 14 + Math.round(budget * 0.5));
   }
+  /* true when a label box touches a dot circle (xs, ys, rs are dot centres and radii, pad = gap) */
+  function rectHitsDots(rect, xs, ys, rs) {
+    for (var i = 0; i < xs.length; i++) {
+      var cx = xs[i],
+        cy = ys[i],
+        r = rs[i];
+      if (cx < rect.x - r || cx > rect.x + rect.w + r || cy < rect.y - r || cy > rect.y + rect.h + r) continue;
+      var nx = cx < rect.x ? rect.x : cx > rect.x + rect.w ? rect.x + rect.w : cx;
+      var ny = cy < rect.y ? rect.y : cy > rect.y + rect.h ? rect.y + rect.h : cy;
+      var dx = cx - nx,
+        dy = cy - ny;
+      if (dx * dx + dy * dy < r * r) return true;
+    }
+    return false;
+  }
   /**
    * Draw labels on a 2D context. get(i) returns {x, y, r, on} in screen pixels for entry index i.
    */
@@ -821,6 +837,31 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
     var maxL = selSet ? 90 : maxLabelsFor(budget) + trail.pins.length;
     var count = 0;
     var labels = [];
+    // dots on screen: a label prefers a spot that covers no dot, and never covers a named dot
+    var ox = [],
+      oy = [],
+      orr = [],
+      nx = [],
+      ny = [],
+      nr = [];
+    var namedKeys = new Set();
+    for (var _n = 0; _n < cand.length && _n < maxL + 12; _n++) namedKeys.add(cand[_n].key);
+    for (var _d = 0; _d < N; _d++) {
+      var _dk = ENTRIES[_d].key,
+        _vis = state.visArr[_d] === 1;
+      if (!_vis && !pinNo.has(_dk)) continue;
+      var _dp = get(_d);
+      if (!_dp || !(_dp.r > 0) || !_dp.on) continue;
+      if (_dp.x < -20 || _dp.x > W + 20 || _dp.y < topStrip - 20 || _dp.y > H + 20) continue;
+      ox.push(_dp.x);
+      oy.push(_dp.y);
+      orr.push(_dp.r + 1);
+      if (namedKeys.has(_dk)) {
+        nx.push(_dp.x);
+        ny.push(_dp.y);
+        nr.push(_dp.r + 1.5);
+      }
+    }
     for (    var _i = 0, _cand = cand; _i < _cand.length; _i++) {
       var c = _cand[_i];
       if (count >= maxL && !c.force) continue;
@@ -833,8 +874,10 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
       var tw = ctx.measureText(M.dispName(_e)).width,
         th = 15;
       // try the preferred spot first, then other sides, so close major names both keep a label
-      var tries = [[px + r + 6, py - r - 4], [px + r + 6, py + r + 6], [px - r - 6 - tw, py - r - 4], [px - r - 6 - tw, py + r + 6], [px - tw / 2, py - r - 14], [px - tw / 2, py + r + 10]];
-      var chosen = null;
+      var tries = [[px + r + 6, py - r - 4], [px + r + 6, py + r + 6], [px - r - 6 - tw, py - r - 4], [px - r - 6 - tw, py + r + 6], [px - tw / 2, py - r - 14], [px - tw / 2, py + r + 10], [px + r + 6, py + 4], [px - r - 6 - tw, py + 4], [px + r + 10, py - r - 18], [px + r + 10, py + r + 20], [px - r - 10 - tw, py - r - 18], [px - r - 10 - tw, py + r + 20], [px - tw / 2, py - r - 30], [px - tw / 2, py + r + 26]];
+      var chosen = null,
+        freeDot = null,
+        freeNamed = null;
       for (var _t2 = 0; _t2 < tries.length; _t2++) {
         var tx = tries[_t2][0],
           ty = tries[_t2][1];
@@ -862,15 +905,24 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
           _iterator4.f();
         }
         if (hit) continue;
-        chosen = {
+        var candBox = {
           tx: tx,
           ty: ty,
           rect: rect
         };
-        break;
+        if (!rectHitsDots(rect, ox, oy, orr)) {
+          chosen = candBox;
+          break;
+        }
+        if (!freeNamed && !rectHitsDots(rect, nx, ny, nr)) freeNamed = candBox;
+        if (!freeDot) freeDot = candBox;
       }
+      if (!chosen) chosen = freeNamed;
       if (!chosen) {
         if (!c.force) continue;
+        chosen = freeDot;
+      }
+      if (!chosen) {
         var _tx = px + r + 6,
           _ty = py - r - 4;
         chosen = {
@@ -2623,7 +2675,7 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
     if (state.phase !== 'all') filters.push('phase: ' + M.phaseName(state.phase));
     if (state.group !== 'all') filters.push('group: ' + state.group);
     var html = '<h2>the myth web &mdash; entries in view</h2>';
-    html += '<p class="print-meta">' + list.length + ' of ' + ENTRIES.length + ' entries, in mythic order' + (filters.length ? ' &middot; ' + esc(filters.join(' &middot; ')) : '') + '. Printed from mythology-web.html.</p>';
+    html += '<p class="print-meta">' + list.length + ' of ' + ENTRIES.length + ' entries, in mythic order' + (filters.length ? ' &middot; ' + esc(filters.join(' &middot; ')) : '') + '. Printed from index.html.</p>';
     html += '<ol class="print-entries">' + list.map(function (e) {
       return '<li><b>' + esc(M.dispName(e)) + '</b> <span>' + esc(M.typeName(e.type)) + ' &middot; ' + esc(M.phaseName(e.phase)) + (e.tag ? ' &mdash; ' + esc(e.tag) : '') + '</span><br><em>Sources: ' + esc(Object.keys(e.src).map(function (k) {
         return M.SRC[k] ? M.SRC[k].short + ' p. ' + e.src[k].join(', ') : k;

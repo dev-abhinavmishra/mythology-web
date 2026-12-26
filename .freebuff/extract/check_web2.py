@@ -1,4 +1,4 @@
-"""Round 2 browser checks for mythology-web.html: 2D/3D, importance, labels, pins, trail, print, phone 390."""
+"""Round 2 browser checks for index.html: 2D/3D, importance, labels, pins, trail, print, phone 390."""
 import json
 import pathlib
 import sys
@@ -56,14 +56,14 @@ NPH_TROJAN = sum(1 for e in _ENT if e["phase"] == "trojan")
 def desktop(p, b):
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     page = ctx.new_page(); watch(page, "web")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#web"); page.wait_for_timeout(900)
+    page.goto((ROOT / "index.html").as_uri() + "#web"); page.wait_for_timeout(900)
 
     # --- load, stats, performance hooks ---
     stat = page.inner_text("#statVis")
     check(f"web loads with {NE} entries / {NL} links", str(NE) in stat and str(NL) in stat, stat)
     perf = page.evaluate("() => window.__mythPerf")
     check("perf hook reports startup and draw time", perf and perf["initMs"] > 0 and perf["draws"] > 0 and perf["drawMsSum"] > 0, perf)
-    check("no external URLs in page", "http://" not in (ROOT / "mythology-web.html").read_text(encoding="utf-8").replace("%3A%2F%2F", "") and "https://" not in (ROOT / "mythology-web.html").read_text(encoding="utf-8"))
+    check("no external URLs in page", "http://" not in (ROOT / "index.html").read_text(encoding="utf-8").replace("%3A%2F%2F", "") and "https://" not in (ROOT / "index.html").read_text(encoding="utf-8"))
 
     # --- importance sizing ---
     zr = debug(page, "d.zoomRatio()")
@@ -263,7 +263,7 @@ def desktop(p, b):
     check("cleared trail stays cleared after reload", debug(page, "d.pins()") == [], debug(page, "d.pins()"))
 
     # deep link
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#e=herakles"); page.wait_for_timeout(1000)
+    page.goto((ROOT / "index.html").as_uri() + "#e=herakles"); page.wait_for_timeout(1000)
     check("deep link #e=herakles opens Heracles", page.inner_text("#detail h2") == "Heracles (Hercules)" and debug(page, "d.sel()") == "herakles", page.inner_text("#detail h2"))
     page.close(); ctx.close()
 
@@ -271,7 +271,7 @@ def desktop(p, b):
 def mobile(p, b):
     ctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
     page = ctx.new_page(); watch(page, "web-mobile")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#web"); page.wait_for_timeout(1000)
+    page.goto((ROOT / "index.html").as_uri() + "#web"); page.wait_for_timeout(1000)
     sw = page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]")
     check("phone 390: no horizontal overflow", sw[0] <= sw[1], sw)
     hs = page.evaluate("""() => { const h = s => { const el = document.querySelector(s); return el ? Math.round(el.getBoundingClientRect().height) : null; };

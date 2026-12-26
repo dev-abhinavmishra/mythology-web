@@ -1,4 +1,4 @@
-"""Round 5 browser checks for the myth library page (mythology-web.html).
+"""Round 5 browser checks for the myth library page (index.html).
 
 Views checked at 1440 and 390 wide: library (home), filters, search, myth reader,
 figure page, cast web 2D and 3D (entered from a myth, focused, then widened),
@@ -101,7 +101,7 @@ def run(width, label, p):
                         device_scale_factor=1, is_mobile=mobile, has_touch=mobile)
     page = ctx.new_page()
     watch(page, tag)
-    url = (ROOT / "mythology-web.html").as_uri()
+    url = (ROOT / "index.html").as_uri()
     page.goto(url)
     page.wait_for_timeout(900)
 

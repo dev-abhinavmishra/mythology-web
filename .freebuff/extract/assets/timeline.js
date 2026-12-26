@@ -8,7 +8,7 @@ function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread n
 function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
 function _iterableToArray(r) { var e = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { for (var t, o = [], a = e.call(r); !(t = a.next()).done;) o.push(t.value); return o; } }
 function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
-/* the myth web: the timeline, genealogy and connections views (part of mythology-web.html). Seven views over the same data. */
+/* the myth web: the timeline, genealogy and connections views (part of index.html). Seven views over the same data. */
 (function () {
   'use strict';
 
@@ -1613,7 +1613,7 @@ function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length)
       }).map(function (t) {
         return M.typeName(t);
       });
-      el.innerHTML = '<h2>Timeline axis &mdash; entries in view</h2><p class="print-meta">' + list.length + ' of ' + ENTRIES.length + ' entries, in mythic order' + (off.length ? ' &middot; types hidden: ' + esc(off.join(', ')) : '') + '. Printed from mythology-web.html.</p>' + '<ol class="print-entries plist">' + list.map(function (e) {
+      el.innerHTML = '<h2>Timeline axis &mdash; entries in view</h2><p class="print-meta">' + list.length + ' of ' + ENTRIES.length + ' entries, in mythic order' + (off.length ? ' &middot; types hidden: ' + esc(off.join(', ')) : '') + '. Printed from index.html.</p>' + '<ol class="print-entries plist">' + list.map(function (e) {
         return printEntryLi(e, false);
       }).join('') + '</ol>';
     } else if (v === 'list') {

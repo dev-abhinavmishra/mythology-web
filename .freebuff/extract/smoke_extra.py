@@ -15,7 +15,7 @@ with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome")
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     page = ctx.new_page(); watch(page, "web")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#web"); page.wait_for_timeout(800)
+    page.goto((ROOT / "index.html").as_uri() + "#web"); page.wait_for_timeout(800)
     page.fill("#q", "zeus"); page.wait_for_timeout(250); page.keyboard.press("Enter"); page.wait_for_timeout(500)
     z1 = page.inner_text("#zoomLevel")
     page.click("#zoomIn"); page.wait_for_timeout(300)
@@ -35,7 +35,7 @@ with sync_playwright() as p:
     page.close()
 
     page = ctx.new_page(); watch(page, "timeline")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#timeline=genealogy"); page.wait_for_timeout(1100)
+    page.goto((ROOT / "index.html").as_uri() + "#timeline=genealogy"); page.wait_for_timeout(1100)
     nodes = page.evaluate("[...document.querySelectorAll('#treeWrap .tnode')].map(n => n.dataset.entry)")
     print("Gaia tree nodes:", len(nodes), "unique:", len(set(nodes)), "| note:", page.inner_text("#treeWrap .tree-note")[:95])
     house2 = page.locator("#houseList .house-btn").nth(1)
@@ -56,7 +56,7 @@ with sync_playwright() as p:
     # mobile checks
     ctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
     page = ctx.new_page(); watch(page, "mobile")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#web"); page.wait_for_timeout(800)
+    page.goto((ROOT / "index.html").as_uri() + "#web"); page.wait_for_timeout(800)
     print("mobile detail starts hidden:", page.get_attribute("#detail", "aria-hidden"), "| visibility:", page.evaluate("getComputedStyle(document.getElementById('detail')).visibility"))
     page.fill("#q", "zeus"); page.wait_for_timeout(250); page.keyboard.press("Enter"); page.wait_for_timeout(500)
     print("mobile detail after select:", page.get_attribute("#detail", "aria-hidden"), "|", page.evaluate("getComputedStyle(document.getElementById('detail')).visibility"), "| title:", page.inner_text("#detail h2"))
@@ -71,7 +71,7 @@ with sync_playwright() as p:
     page.close()
 
     page = ctx.new_page(); watch(page, "tl-mobile")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#timeline=groups"); page.wait_for_timeout(1100)
+    page.goto((ROOT / "index.html").as_uri() + "#timeline=groups"); page.wait_for_timeout(1100)
     hs = page.evaluate("""() => {
       const h = el => el ? Math.round(el.getBoundingClientRect().height) : null;
       return {mchip: h(document.querySelector('#groupEntries .mchip')), chip: h(document.querySelector('#axisTypes .chip')),

@@ -121,6 +121,40 @@ EXPECTED_STORY_JS = """() => {
 }"""
 
 
+DOTS_JS = """() => {
+  const d = window.__mythDebug;
+  const el = document.getElementById('gl');
+  const box = (el.offsetParent !== null && getComputedStyle(el).display !== 'none') ? el : document.getElementById('stage');
+  const b = box.getBoundingClientRect();
+  const labels = new Set(d.labels());
+  let rmin = 1e9, rmax = 0;
+  const named = [], all = [];
+  for (const e of FINAL.entries) {
+    const p = d.project(e.key);
+    if (!p || !(p.r > 0)) continue;
+    if (p.z !== 0 && p.z < 5) continue;
+    if (p.x < 0 || p.y < 0 || p.x > b.width || p.y > b.height) continue;
+    if (p.r < rmin) rmin = p.r;
+    if (p.r > rmax) rmax = p.r;
+    all.push({ x: p.x, y: p.y, r: p.r });
+    if (labels.has(e.key)) named.push({ x: p.x, y: p.y, r: p.r });
+  }
+  return { rmin: rmin, rmax: rmax, named: named, all: all };
+}"""
+
+
+def label_dot_hits(rects, dots, pad=0.5):
+    n = 0
+    for a in rects:
+        for p in dots:
+            cx = min(max(p["x"], a["x"]), a["x"] + a["w"])
+            cy = min(max(p["y"], a["y"]), a["y"] + a["h"])
+            dx, dy = p["x"] - cx, p["y"] - cy
+            if dx * dx + dy * dy < (p["r"] + pad) ** 2:
+                n += 1
+    return n
+
+
 def canvas_rect(page):
     return page.evaluate("""() => {
       const gl = document.getElementById('gl'), st = document.getElementById('stage');
@@ -143,6 +177,11 @@ def view_checks(page, tag, view, mode, width, label):
     check(f"{label}: {view} {mode} labels major names only at fit", (6 if width >= 800 else 5) <= len(labels) <= 16 and "zeus" in labels and "herakles" in labels, labels)
     check(f"{label}: {view} {mode} labels do not overlap", ov == 0 and len(rects) == len(labels), {"overlaps": ov, "labels": len(labels), "rects": len(rects)})
     check(f"{label}: {view} {mode} labels stay inside the map", inside, rects[:2])
+    dots = page.evaluate(DOTS_JS)
+    named_hits = label_dot_hits(rects, dots["named"])
+    check(f"{label}: {view} {mode} labels do not cover the named dots", named_hits == 0, {"hits": named_hits, "labels": len(labels)})
+    check(f"{label}: {view} {mode} dot size follows importance at fit (largest / smallest)", dots["rmax"] / max(dots["rmin"], 0.01) >= 6.0, {"min": round(dots["rmin"], 2), "max": round(dots["rmax"], 2)})
+    print(f"  dots {label} {view} {mode}: {dots['rmin']:.2f} .. {dots['rmax']:.2f} px")
     stations = view == "story"
     boxes = page.evaluate(BBOX_JS, stations)
     sep_ov = overlap_count(boxes, tol=4)
@@ -152,6 +191,29 @@ def view_checks(page, tag, view, mode, width, label):
     check(f"{label}: {view} {mode} draws through the WebGL layer when 3D", (perf["mode"] == "3d") == (mode == "3d"), perf["mode"])
     print(f"  perf {label} {view} {mode}: draws={perf['draws']} lastDrawMs={perf['lastDrawMs']} labels={perf['lastLabels']} arrangeMs={perf['arrangeMs']} zoom={round(dbg(page, 'd.zoomRatio()'), 2)}")
     return labels, rects, perf
+
+
+def zoom_sweep(page, tag, view, mode, width, label):
+    """Zoom in and out: labels never overlap each other or cover a named dot, and stay visible when zoomed out."""
+    def grab():
+        rects = dbg(page, "d.labelRects()")
+        labels = dbg(page, "d.labels()")
+        dots = page.evaluate(DOTS_JS)
+        return labels, overlap_count(rects), label_dot_hits(rects, dots["named"])
+    steps = [grab()]
+    for _ in range(4):
+        page.click("#zoomIn"); page.wait_for_timeout(150)
+        steps.append(grab())
+    for _ in range(8):
+        page.click("#zoomOut"); page.wait_for_timeout(150)
+        steps.append(grab())
+    page.click("#fitBtn"); page.wait_for_timeout(350)
+    worst_ov = max(s[1] for s in steps)
+    worst_dot = max(s[2] for s in steps)
+    check(f"{label}: {view} {mode} labels never overlap each other at any zoom step ({len(steps)} steps)", worst_ov == 0, {"overlaps": worst_ov, "counts": [len(s[0]) for s in steps]})
+    check(f"{label}: {view} {mode} labels never cover a named dot at any zoom step", worst_dot == 0, {"hits": worst_dot})
+    out = steps[12]
+    check(f"{label}: {view} {mode} labels stay visible when zoomed out", len(out[0]) >= 5 and "zeus" in out[0] and "herakles" in out[0], out[0])
 
 
 SEL_JS = """() => {
@@ -189,7 +251,7 @@ def run(width, label, p):
                         device_scale_factor=2 if mobile else 1, is_mobile=mobile, has_touch=mobile)
     page = ctx.new_page()
     logs = watch(page, tag)
-    url = (ROOT / "mythology-web.html").as_uri()
+    url = (ROOT / "index.html").as_uri()
     page.goto(url + "#web")
     page.wait_for_timeout(1100)
 
@@ -209,6 +271,7 @@ def run(width, label, p):
         check(f"{label}: layout switch tap targets are at least 44 px", all(v is not None and v >= 44 for v in hs.values()), hs)
 
     view_checks(page, tag, "type", "2d", width, label)
+    zoom_sweep(page, tag, "type", "2d", width, label)
     selection_checks(page, tag, "type", "2d", width, label)
     check(f"{label}: type view 2D has no clipped text", not page.evaluate(CLIP_JS), page.evaluate(CLIP_JS))
     check(f"{label}: type view 2D has no horizontal page scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth + 1"))
@@ -227,6 +290,7 @@ def run(width, label, p):
     # 3D in By type
     page.click("#mode3d"); page.wait_for_timeout(1000)
     view_checks(page, tag, "type", "3d", width, label)
+    zoom_sweep(page, tag, "type", "3d", width, label)
     selection_checks(page, tag, "type", "3d", width, label)
     check(f"{label}: type view 3D has no console errors", not logs(), logs()[:2])
     page.locator("#gl").scroll_into_view_if_needed(); page.wait_for_timeout(400)
@@ -239,6 +303,7 @@ def run(width, label, p):
     ls2 = dbg(page, "d.layoutSize()")
     check(f"{label}: Story order layout is wider than tall in rows", ls2["cur"] == "story" and ls2["LW"] == 7040 and ls2["LH"] > 3000, ls2)
     view_checks(page, tag, "story", "3d", width, label)
+    zoom_sweep(page, tag, "story", "3d", width, label)
     selection_checks(page, tag, "story", "3d", width, label)
     check(f"{label}: story view 3D has no console errors", not logs(), logs()[:2])
     page.locator("#gl").scroll_into_view_if_needed(); page.wait_for_timeout(400)
@@ -246,6 +311,7 @@ def run(width, label, p):
 
     page.click("#mode2d"); page.wait_for_timeout(800)
     view_checks(page, tag, "story", "2d", width, label)
+    zoom_sweep(page, tag, "story", "2d", width, label)
     selection_checks(page, tag, "story", "2d", width, label)
     check(f"{label}: story view 2D has no clipped text", not page.evaluate(CLIP_JS), page.evaluate(CLIP_JS))
     check(f"{label}: story view 2D has no horizontal page scroll", page.evaluate("() => document.documentElement.scrollWidth <= window.innerWidth + 1"))

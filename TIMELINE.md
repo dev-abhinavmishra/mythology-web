@@ -1,9 +1,14 @@
 # the myth web — Timeline and Genealogy: how mythic order works
 
-**Round 8: one page.** The timeline page is merged into `mythology-web.html` as the **Timeline**
+**Round 9: `index.html`.** The built page is now `index.html`, so a web host shows it at the root
+address. `mythology-web.html` is a small redirect page to `index.html` that keeps the part after
+`#`. On the cast web the dot size now shows importance more clearly (radius 1.5 to 14.0 units,
+about 9 times from the smallest entry to Zeus, in 2D and 3D), and labels keep clear of dots.
+
+**Round 8: one page.** The timeline page is merged into `index.html` as the **Timeline**
 view (the Timeline button in the top bar; addresses `#timeline` and `#timeline=<tab>`). The old
 file `mythology-timeline.html` is now a small redirect page that sends old links to the new view.
-Round 5 made the home page the myth library in `mythology-web.html` (176 retellings in 15 cycles
+Round 5 made the home page the myth library in `index.html` (176 retellings in 15 cycles
 after Round 6, a myth reader, figure pages and the cast web). **Round 6** found the Morford &
 Lenardon textbook in the folder and used it as source `book`: 128 new entries, 25 restored
 entries, 7 corrections and 4 new myths, with the chapter check in `morford_coverage.md`.
@@ -22,9 +27,9 @@ gods and heroes, from the first powers to Rome.
 
 Two parts of the page use this same order:
 
-- The **Timeline** view of `mythology-web.html` (`#timeline`) shows it as the Axis view, the List
+- The **Timeline** view of `index.html` (`#timeline`) shows it as the Axis view, the List
   view, and the phase cards.
-- The cast web in `mythology-web.html` (route `#web`) has two layouts, both in 2D and 3D. **By type** (the default) groups entries into six labelled zones, and inside each zone entries follow
+- The cast web in `index.html` (route `#web`) has two layouts, both in 2D and 3D. **By type** (the default) groups entries into six labelled zones, and inside each zone entries follow
   the same mythic order. **Story order** lays entries out by first appearance across the myths in
   library order (cycle order, then myth order), one station per myth, with a final band for entries
   that no myth mentions. In 3D, By type is six terraced blocks (the back row set back and raised),
@@ -193,12 +198,14 @@ Achilles, The Argonauts. Median score 12.8.
 
 - On the timeline Axis, node radius and labels follow this score.
 - On the cast web, node radius (2D and 3D) and labels follow this score too. At full zoom out a
-  minor figure's label is hidden; zoom in and it appears.
+  minor figure's label is hidden; zoom in and it appears. Since Round 9 the radius runs from 1.5
+  units (smallest entry) to 14.0 (Zeus), about 9 times. Labels try a clear place around their dot
+  and never cover a named dot.
 - List, Phase, Group, and Type cards on the timeline use the same order for their key names.
 
 ## Same data, one page
 
-`mythology-web.html` holds everything: the myth library (home), the myth reader, the figure pages,
+`index.html` holds everything: the myth library (home), the myth reader, the figure pages,
 the cast web (the constellation map with a detail panel, a 2D/3D switch, the By type / Story order
 switch for the full web, a pin trail, study notes and a print list) and the Timeline view with its
 seven tabs. It embeds `final.json`, `links.json` and the Round 5 `myths.json`; the Story order

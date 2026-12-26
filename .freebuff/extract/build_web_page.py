@@ -1,4 +1,4 @@
-"""Build mythology-web.html: the myth library (home), myth reader, figure pages, and the cast web.
+"""Build index.html: the myth library (home), myth reader, figure pages, and the cast web.
 
 Views (hash routes, single offline file):
   #lib / #cycle=<key>   the library: all myths in cycles, search and filters
@@ -12,7 +12,7 @@ Views (hash routes, single offline file):
 import json
 from build_common import ROOT, asset, load_data, data_script, js_json, esc
 
-OUT = ROOT / "mythology-web.html"
+OUT = ROOT / "index.html"
 
 # ---- the Timeline view (the old timeline page, now one view of this page) ----
 TL_TABS = [("axis", "Axis"), ("list", "List"), ("phases", "Phases"), ("genealogy", "Genealogy"),

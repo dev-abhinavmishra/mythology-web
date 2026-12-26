@@ -50,6 +50,6 @@ def check(name):
 
 
 if __name__ == "__main__":
-    names = sys.argv[1:] or ["mythology-web.html", "mythology-timeline.html"]
+    names = sys.argv[1:] or ["index.html", "mythology-web.html", "mythology-timeline.html"]
     results = [check(n) for n in names]
     sys.exit(0 if all(results) else 1)

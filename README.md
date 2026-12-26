@@ -13,8 +13,9 @@ page.
 
 | File | What it is |
 | --- | --- |
-| `mythology-web.html` | the myth web (home page). **Home = the myth library**: 176 myths in 15 cycles as cards, with search by Greek or Roman name and filters by cycle, figure, place and source. **Myth reader** (`#m=<key>`): title with Roman form, hook, numbered story sections with linked names, cast with roles, key places, key terms, sources with chapters and pages, variants and notes, and what to open next. **Figure page** (`#f=<key>`): Greek and Roman names, study note, family, the myths the figure appears in with roles. **Cast web** (`#web`, `#cast=<myth>`, `#around=<figure>`): the old constellation map as a support view, 2D/3D, pin trail, focused on a myth's cast or a figure and one click to widen. The full web has two layouts: **By type** (default: six labelled zones, one per type) and **Story order** (entries in the order they first appear across the myths, one station per myth in library order, then a band for entries not in any myth). **Study notes** show or hide the notes. **Timeline** (`#timeline`, `#timeline=<tab>`): seven views in the same page: Axis (default), List, Phases, Genealogy, Groups, Types, Connections. Reachable from the top bar, from every cast-web entry panel ("Timeline & list →") and from the footer. In the Timeline view, the **Study notes** button shows or hides the notes under each list card and in entry panels, and "Print this view" prints a readable list of the entries in that view. |
-| `mythology-timeline.html` | Small redirect page (Round 8): sends old links to the Timeline view in `mythology-web.html#timeline` (old tab hashes such as `#list` map to `#timeline=list`). It holds no data. |
+| `index.html` | the myth web (home page). **Home = the myth library**: 176 myths in 15 cycles as cards, with search by Greek or Roman name and filters by cycle, figure, place and source. **Myth reader** (`#m=<key>`): title with Roman form, hook, numbered story sections with linked names, cast with roles, key places, key terms, sources with chapters and pages, variants and notes, and what to open next. **Figure page** (`#f=<key>`): Greek and Roman names, study note, family, the myths the figure appears in with roles. **Cast web** (`#web`, `#cast=<myth>`, `#around=<figure>`): the old constellation map as a support view, 2D/3D, pin trail, focused on a myth's cast or a figure and one click to widen. The full web has two layouts: **By type** (default: six labelled zones, one per type) and **Story order** (entries in the order they first appear across the myths, one station per myth in library order, then a band for entries not in any myth). **Study notes** show or hide the notes. **Timeline** (`#timeline`, `#timeline=<tab>`): seven views in the same page: Axis (default), List, Phases, Genealogy, Groups, Types, Connections. Reachable from the top bar, from every cast-web entry panel ("Timeline & list →") and from the footer. In the Timeline view, the **Study notes** button shows or hides the notes under each list card and in entry panels, and "Print this view" prints a readable list of the entries in that view. |
+| `mythology-web.html` | Small redirect page (Round 9): sends old links to `index.html`, keeping the address part after `#` (for example `mythology-web.html#web` goes to `index.html#web`). It holds no data. |
+| `mythology-timeline.html` | Small redirect page (Round 8, moved in Round 9): sends old links to the Timeline view in `index.html#timeline` (old tab hashes such as `#list` map to `#timeline=list`). It holds no data. |
 | `screenshots/` | Screenshots at 1440 and 390 wide for the library, myth reader, figure page, focused cast web, cast web 2D and 3D, and the timeline views. See the list at the end of this file. These stay on this computer; the GitHub repo does not hold them. |
 | `final.json` | All entries with type, phase, mythic order, description, short tagline, source pages, relation fields, `romanName` where a Roman name exists, and importance (`imp`, `rank`, `mentions`). |
 | `myths.json` | The 176 myth retellings (Round 5, extended in Round 6). For each myth: cycle, hook, lead figures, numbered sections (with `[[entry key]]` links inline), cast with roles, key places, key terms, sourced variants, a depth note when the sources are thin, and the citations (source, pages, CSK chapter). Built by `build_myths.py` from `.freebuff/extract/myths/*.py`. |
@@ -26,16 +27,19 @@ page.
 
 ## What the GitHub repo holds
 
-The repo holds only the project: the two HTML pages, `final.json`, `links.json`, `myths.json`,
+The repo holds only the project: `index.html` (the built page), the two small redirect pages
+`mythology-web.html` and `mythology-timeline.html`, `final.json`, `links.json`, `myths.json`,
 `README.md`, `TIMELINE.md`, `morford_coverage.md`, and `.freebuff/extract/` (data modules, builders,
 checks, page assets, the small data files the build reads, and `text/`). The build reads `text/`
 for citations and importance scores, so it stays in the repo. The study folders, `screenshots/`,
 `text_extra/`, the NJCL results text files, and the scan dumps (`book_candidates.json`,
 `outline_candidates.json`) stay on this computer only and are listed in `.gitignore`.
 
-The site is one self-contained HTML page, `mythology-web.html`. It holds the data, styles, and
+The site is one self-contained HTML page, `index.html`. It holds the data, styles, and
 scripts inside the file. It makes no network requests and needs no server. Open it by
-double-clicking. `mythology-timeline.html` is a small redirect page for old links.
+double-clicking. `mythology-web.html` and `mythology-timeline.html` are small redirect pages for
+old links. A web host therefore shows the full site at the root address: the live copy at
+`https://mythology-web.vercel.app/` loads `index.html` directly.
 
 **Round 6** found the Morford & Lenardon textbook in the folder (`Classical Mythology – Morford and
 Lenardon 7th Ed.pdf`, 832 pages, text layer present) and used it as source `book`. `final.json` now
@@ -45,12 +49,30 @@ in Roman legend The Rape of Lucretia). See the Round 6 section below and `morfor
 
 Round 5 adds `myths.json` (see below) and the three views built from it.
 
+## Round 9 — the page is `index.html`, and dot size shows importance clearly
+
+- **Built page renamed to `index.html`.** The web host serves `index.html` at the root address, so
+  `https://mythology-web.vercel.app/` now opens the site. `build_web_page.py` writes `index.html`;
+  `mythology-web.html` is now a small redirect page to `index.html` that keeps the part after `#`.
+  `mythology-timeline.html` points to `index.html#timeline`. The check scripts open `index.html`.
+- **Dot size.** `nodeRadius` in `web.js` now uses a steeper curve, `1.5 + 12.5 * imp^1.3`
+  (importance 0..1): the smallest dot is 1.5 and Zeus is 14.0 in map units, about 9 times as large
+  in radius. On screen at full zoom out the dot radius runs from about 1.2 px to about 12 px
+  (2D) and 1.4 px to about 13–16 px (3D); zoomed in, the biggest dot reaches about 30 px. The
+  same sizes are used in By type and Story order, 2D and 3D. The look and palette are the same.
+- **Labels avoid dots.** Label placement now tries 14 places around its node (both sides, above,
+  below, and a wider ring). It uses the first place that touches no other label and no dot, keeps
+  a named dot clear in every case, and hides a minor name if no clear place near its dot exists.
+  `check_webviews.py` checks at fit and at 12 zoom steps (4 in, 8 out) for both views, both modes
+  and both widths that labels never overlap each other, never cover a named dot, and stay visible
+  when zoomed out.
+
 ## Round 8 — one page: the timeline views move into the myth web
 
 Round 8 merges the old timeline page into the web page. The site is now a single page,
-`mythology-web.html`.
+`index.html`.
 
-- **Where it went.** The seven timeline views are one more view of `mythology-web.html`, opened by
+- **Where it went.** The seven timeline views are one more view of `index.html`, opened by
 the new **Timeline** button in the top bar. Addresses: `#timeline` (last tab used, Axis at first)
 and `#timeline=<tab>` for `axis`, `list`, `phases`, `genealogy`, `groups`, `types`, `connections`.
 The view switch stays as it was: **Myths** (library), **Cast web** and **Timeline**. Inside the
@@ -61,7 +83,7 @@ cards; the Genealogy trees; the Groups cards and tags; the Types cards; the Conn
 its relation picker and name filter; "Print this view"; and the entry panel (drawer) with its
 links to the story or figure page and the cast web. By type and Story order were not duplicated.
 - **What was retired:** `build_timeline_page.py` and its step in `build_all.py`, and the old
-timeline page. `mythology-timeline.html` is now a 1 KB redirect page to `mythology-web.html#timeline`
+timeline page. `mythology-timeline.html` is now a 1 KB redirect page to `index.html#timeline`
 for old links and bookmarks; it holds no data.
 - **How it fits without slowing the page.** The Timeline view is only drawn when you first open
 it. At page load only its addresses and small helpers are set up. Its elements got new ids where
@@ -69,7 +91,7 @@ they would have clashed with the cast web (`#tlDrawer`, `#tlBackdrop`, `#tlTip`)
 share one print block and one Study notes button, and the cast-web detail hook and the timeline
 drawer hook now sit in a small list in `common.js` (`MYTH.detailHooks`, `MYTH.closeHooks`).
 - **Checks and docs.** `check_timeline2.py`, `check_round2b.py`, `check_roman.py`, `check_library.py`,
-`smoke.py` and `smoke_extra.py` now open the timeline views on `mythology-web.html#timeline` and
+`smoke.py` and `smoke_extra.py` now open the timeline views on `index.html#timeline` and
 use the new ids; `check_library.py` checks the Timeline button and the footer link.
 
 ## Round 7 — the myth web
@@ -359,9 +381,10 @@ Median score 12.8.
 
 Where importance is used:
 
-- **Node size** on the cast web and the timeline axis: radius grows with importance. At full zoom out Zeus is about
-  4.5 times the radius of a minor entry, and Heracles, Odysseus, Athena, and Achilles are clearly
-  larger than the crowd.
+- **Node size** on the cast web and the timeline axis: radius grows with importance. On the
+  cast web (Round 9) the radius runs from 1.5 units for the smallest entry to 14.0 for Zeus, about
+  9 times; at full zoom out on screen that is about 1.2 px to 12 px. Heracles, Odysseus, Athena,
+  and Achilles are clearly larger than the crowd, and minor entries are clearly smaller.
 - **Labels**: at full zoom out only the top names carry a label. Zoom in and more names appear;
   on the timeline axis, zooming to a phase shows that phase's key names, and zooming further
   shows the most important names inside the view, including minor ones.
@@ -416,7 +439,7 @@ Roman Legend (9).
 - Leader figures with a Roman name give the myth a Roman title on the card and in the reader
   (for example "The Birth of Athena" / "The Birth of Minerva").
 
-### Views and routes in `mythology-web.html`
+### Views and routes in `index.html`
 
 | Route | View |
 | --- | --- |
@@ -444,7 +467,7 @@ panel and the filtered list. The choice is saved in the browser (`localStorage`,
 `MYTH.dispName` helper: library cards, reader title and lead figures, cast, inline links, figure
 pages, the cast web and the timeline.
 
-## Web page features (`mythology-web.html`)
+## Web page features (`index.html`)
 
 These are the features of the **cast web**, the support view. It is entered from a myth
 ("See the cast as a web") or from a figure page, focused on that cast, and **Widen to all entries**
@@ -504,7 +527,7 @@ shows everything. The library is home.
   filters.
 - **Keyboard.** Tab to the map; arrows pan; `+` and `-` zoom; `0` or `R` fits; Enter opens the
   entry nearest the centre; `P` pins the selected entry; Esc closes details; `[` and `]` orbit
-  in 3D. Links like `mythology-web.html#e=herakles` open an entry directly.
+  in 3D. Links like `index.html#e=herakles` open an entry directly.
 - **Performance work.** Typed arrays hold the layout, screen positions, and projections. Edges
   are drawn in one path per link family, and off-screen edges and nodes are skipped. Node shapes
   and labels use a level of detail that depends on zoom. The 3D buffers are built once per filter
@@ -572,7 +595,7 @@ By type layout 11.3 ms, Story order layout 5.4 ms, in-page start-up 0.51 s, last
 desktop and 21 ms on the phone (start-up 0.36 s), and 3D draws of 13–14 ms. `bench.py` was not
 re-run.
 
-Round 8 merges the timeline views into the same page: `mythology-web.html` is 1,574 KB (1,611,846 B)
+Round 8 merges the timeline views into the same page: the page is 1,574 KB (1,611,846 B)
 and `mythology-timeline.html` is a 1.1 KB redirect. Frame time of the cast web did not change in a
 before/after run at 1440 × 900 and 390 × 844 (headless Chrome, 1,374 entries, 5,452 links):
 
@@ -588,6 +611,12 @@ before/after run at 1440 × 900 and 390 × 844 (headless Chrome, 1,374 entries, 
 Layout numbers vary by a few ms from run to run. The Timeline view is only drawn when you open it:
 the first open (the full axis) took 42 ms on desktop and 49 ms on the phone. `bench.py` was not
 re-run.
+
+Round 9 renames the page to `index.html` (1,576 KB, 1,614,034 B) and changes dot sizes and label
+placement on the cast web. In the Round 9 check run the 3D draw time stayed in the same range as
+Round 8: 17.0 ms (By type) and 16.9 ms (Story order) on desktop, 14.7 ms and 12.8 ms on the phone;
+the last 2D draw was 47.1 ms on desktop (first draw after a view switch) and 33.1 ms on the phone.
+`bench.py` was not re-run.
 
 ## How to rebuild
 
@@ -606,7 +635,7 @@ python .freebuff/extract/build_all.py
    `mentions` to `final.json`; writes `.freebuff/extract/importance.json`.
 4. `build_myths.py` — merges `.freebuff/extract/myths/*.py`, checks every link, key and citation,
    writes `myths.json`.
-5. `build_web_page.py` — writes `mythology-web.html` (library, reader, figure pages, cast web, and
+5. `build_web_page.py` — writes `index.html` (library, reader, figure pages, cast web, and
    the timeline views; Round 8).
 6. `check_pages.py` — checks JS syntax with Node, parses every inline script (the web page, all
    seven scripts, and the redirect page) as strict ES5 with acorn (`ecmaVersion: 5`), and checks
@@ -658,7 +687,7 @@ temp folder, not the project):
   pin trail across filters, mode switch, reload, reorder and clear, print list, deep link.
   In 3D, when two node centres nearly coincide (within 1.5 px), the tap picks the larger node
   (then the one nearer the camera), so a minor node cannot block a major one (Round 4).
-- `check_timeline2.py` — the Timeline view (`mythology-web.html#timeline`) on desktop 1440 and
+- `check_timeline2.py` — the Timeline view (`index.html#timeline`) on desktop 1440 and
   phone 390: opens inside the page, all seven tabs, axis labels by importance at zoom levels,
   drawer links to the story or figure page and the cast web, print output for each tab.
 - `check_roman.py` — Greek and Roman names: display helper, search by Roman name on the cast web
@@ -683,7 +712,7 @@ temp folder, not the project):
 - All links, counts, orders, and importance scores are generated from the notes. If a source
   page does not state a fact, the myth web does not add it.
 - Not built, by design: quizzes, a paths finder, and print sheets per phase. The site is one
-  page (`mythology-web.html`); `mythology-timeline.html` is only a redirect for old links.
+  page (`index.html`); `mythology-timeline.html` is only a redirect for old links.
 - The 2D/3D switch and the By type / Story order switch are on the cast web only. The Timeline
   view (`#timeline`) and its seven tabs are 2D, and the timeline does not use the two cast-web
   layouts.

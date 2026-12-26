@@ -1,4 +1,4 @@
-"""Browser checks for the timeline views inside mythology-web.html (#timeline): 7 tabs, axis importance and labels, print per view, phone 390."""
+"""Browser checks for the timeline views inside index.html (#timeline): 7 tabs, axis importance and labels, print per view, phone 390."""
 import pathlib
 import sys
 import tempfile
@@ -43,7 +43,7 @@ def go_view(page, name):
 def desktop(p, b):
     ctx = b.new_context(viewport={"width": 1440, "height": 900})
     page = ctx.new_page(); watch(page, "tl")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#timeline"); page.wait_for_timeout(1100)
+    page.goto((ROOT / "index.html").as_uri() + "#timeline"); page.wait_for_timeout(1100)
     check("timeline views open inside the one page", page.evaluate("() => window.__mythLib.state().view === 'timeline' && !document.getElementById('viewTimeline').hidden && !!document.querySelector('.top-nav #navTl.active') && window.__mythTl.view() === 'axis'"),
           page.evaluate("() => [window.__mythLib.state().view, window.__mythTl.view()]"))
 
@@ -226,7 +226,7 @@ def desktop(p, b):
 def mobile(p, b):
     ctx = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
     page = ctx.new_page(); watch(page, "tl-mobile")
-    page.goto((ROOT / "mythology-web.html").as_uri() + "#timeline"); page.wait_for_timeout(1100)
+    page.goto((ROOT / "index.html").as_uri() + "#timeline"); page.wait_for_timeout(1100)
     sw = page.evaluate("[document.documentElement.scrollWidth, window.innerWidth]")
     check("phone 390: axis has no horizontal overflow", sw[0] <= sw[1], sw)
     minor_m = page.evaluate("() => { const s = FINAL.entries.slice().sort((a, b) => b.rank - a.rank); return s[0].key + '|' + s[0].title; }")

@@ -1,4 +1,4 @@
-/* Myth library, myth reader and figure pages for mythology-web.html. ES5 syntax. */
+/* Myth library, myth reader and figure pages for index.html. ES5 syntax. */
 (function () {
   'use strict';
 
