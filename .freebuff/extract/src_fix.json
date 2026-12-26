@@ -1,0 +1,4376 @@
+{
+ "nyx": {
+  "src": {
+   "ovid": [
+    9,
+    29
+   ],
+   "iliad": [
+    19
+   ]
+  }
+ },
+ "lyctus": {
+  "src": {
+   "iliad": [
+    4
+   ]
+  }
+ },
+ "phlegra": {
+  "src": {
+   "ovid": [
+    21
+   ]
+  }
+ },
+ "curetes": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "ovid": [
+    8
+   ],
+   "iliad": [
+    14
+   ]
+  }
+ },
+ "phlegethon": {
+  "src": {
+   "csk": [
+    8,
+    12
+   ],
+   "ovid": [
+    3,
+    4
+   ],
+   "iliad": [
+    4,
+    5
+   ],
+   "odyssey": [
+    11
+   ],
+   "aeneid": [
+    2,
+    3
+   ],
+   "morford": [
+    3,
+    5
+   ],
+   "guide": [
+    5
+   ],
+   "jason": [
+    2
+   ],
+   "hercules": [
+    15,
+    16
+   ],
+   "labors": [
+    5,
+    15
+   ]
+  }
+ },
+ "amaltheia": {
+  "src": {
+   "morford": [
+    1
+   ]
+  }
+ },
+ "eosphorus": {
+  "src": {
+   "ovid": [
+    23
+   ]
+  }
+ },
+ "astraea": {
+  "src": {
+   "ovid": [
+    1
+   ]
+  }
+ },
+ "chloris-goddess": {
+  "src": {
+   "odyssey": [
+    13
+   ],
+   "morford": [
+    5,
+    8
+   ]
+  }
+ },
+ "zephyrus": {
+  "src": {
+   "ovid": [
+    1
+   ],
+   "iliad": [
+    21,
+    28
+   ]
+  }
+ },
+ "notus": {
+  "src": {
+   "ovid": [
+    1,
+    2
+   ]
+  }
+ },
+ "elara": {
+  "src": {
+   "morford": [
+    2
+   ]
+  }
+ },
+ "aloeus": {
+  "src": {
+   "iliad": [
+    9
+   ],
+   "odyssey": [
+    13
+   ]
+  }
+ },
+ "triopas": {
+  "src": {
+   "ovid": [
+    18
+   ]
+  }
+ },
+ "mount-cymbalon": {
+  "src": {
+   "iliad": [
+    11
+   ],
+   "hercules": [
+    6,
+    15
+   ],
+   "labors": [
+    8
+   ],
+   "ages": [
+    3
+   ]
+  }
+ },
+ "colophon": {
+  "src": {
+   "ovid": [
+    11
+   ]
+  }
+ },
+ "eumolpus": {
+  "src": {
+   "ovid": [
+    23
+   ]
+  }
+ },
+ "maenads": {
+  "src": {
+   "csk": [
+    30
+   ],
+   "ovid": [
+    22
+   ]
+  }
+ },
+ "amyclae": {
+  "src": {
+   "iliad": [
+    3
+   ],
+   "aeneid": [
+    27
+   ]
+  }
+ },
+ "epidaurus": {
+  "src": {
+   "ovid": [
+    14,
+    32
+   ],
+   "iliad": [
+    3
+   ],
+   "morford": [
+    12
+   ]
+  }
+ },
+ "hypseus": {
+  "src": {
+   "ovid": [
+    10
+   ]
+  }
+ },
+ "ganymede-myth": {
+  "src": {
+   "csk": [
+    10
+   ],
+   "ovid": [
+    21
+   ],
+   "iliad": [
+    8,
+    26
+   ],
+   "aeneid": [
+    12
+   ],
+   "morford": [
+    3,
+    8
+   ],
+   "hercules": [
+    14
+   ]
+  }
+ },
+ "ops": {
+  "src": {
+   "odyssey": [
+    4
+   ]
+  }
+ },
+ "pluto-nymph": {
+  "src": {
+   "csk": [
+    7,
+    33
+   ],
+   "ovid": [
+    11,
+    20
+   ],
+   "guide": [
+    1
+   ]
+  }
+ },
+ "psamathe": {
+  "src": {
+   "ovid": [
+    23
+   ]
+  }
+ },
+ "aegina": {
+  "src": {
+   "ovid": [
+    12,
+    15
+   ],
+   "iliad": [
+    3
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "phlegyas": {
+  "src": {
+   "ovid": [
+    10
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    14
+   ]
+  }
+ },
+ "niobids": {
+  "src": {
+   "csk": [
+    18
+   ]
+  }
+ },
+ "arcas": {
+  "src": {
+   "csk": [
+    19
+   ],
+   "ovid": [
+    4
+   ]
+  }
+ },
+ "merope-orion": {
+  "src": {
+   "csk": [
+    19
+   ],
+   "iliad": [
+    10
+   ],
+   "morford": [
+    4
+   ]
+  }
+ },
+ "oenopion": {
+  "src": {
+   "csk": [
+    19
+   ]
+  }
+ },
+ "metanira": {
+  "src": {
+   "morford": [
+    4
+   ]
+  }
+ },
+ "mount-sipylus": {
+  "src": {
+   "iliad": [
+    11
+   ],
+   "hercules": [
+    6,
+    15
+   ],
+   "labors": [
+    8
+   ],
+   "ages": [
+    3
+   ]
+  }
+ },
+ "boeotia": {
+  "src": {
+   "csk": [
+    10,
+    44
+   ],
+   "ovid": [
+    5
+   ],
+   "morford": [
+    5
+   ]
+  }
+ },
+ "calydon": {
+  "src": {
+   "ovid": [
+    16
+   ],
+   "iliad": [
+    4,
+    14
+   ]
+  }
+ },
+ "sipylus": {
+  "src": {
+   "ovid": [
+    12
+   ]
+  }
+ },
+ "alcimede": {
+  "src": {
+   "jason": [
+    2
+   ]
+  }
+ },
+ "promachus-jason": {
+  "src": {
+   "iliad": [
+    20
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "amythaon": {
+  "src": {
+   "odyssey": [
+    13,
+    17
+   ],
+   "morford": [
+    5
+   ]
+  }
+ },
+ "tyro": {
+  "src": {
+   "csk": [
+    40
+   ],
+   "ovid": [
+    12
+   ],
+   "odyssey": [
+    4,
+    13
+   ],
+   "morford": [
+    5,
+    13
+   ],
+   "jason": [
+    2
+   ]
+  }
+ },
+ "acastus": {
+  "src": {
+   "ovid": [
+    16,
+    23
+   ],
+   "odyssey": [
+    16
+   ],
+   "morford": [
+    4
+   ],
+   "jason": [
+    12,
+    13
+   ]
+  }
+ },
+ "mopsus": {
+  "src": {
+   "csk": [
+    41,
+    42
+   ],
+   "ovid": [
+    17,
+    25
+   ]
+  }
+ },
+ "ancaeus": {
+  "src": {
+   "csk": [
+    41
+   ],
+   "ovid": [
+    16,
+    17
+   ],
+   "iliad": [
+    4,
+    29
+   ]
+  }
+ },
+ "butes": {
+  "src": {
+   "ovid": [
+    15
+   ],
+   "aeneid": [
+    13,
+    25
+   ]
+  }
+ },
+ "echion": {
+  "src": {
+   "ovid": [
+    6,
+    7
+   ]
+  }
+ },
+ "eurytus": {
+  "src": {
+   "csk": [
+    50,
+    51
+   ],
+   "ovid": [
+    16,
+    17
+   ],
+   "iliad": [
+    4,
+    16
+   ],
+   "odyssey": [
+    10,
+    23
+   ],
+   "aeneid": [
+    27
+   ],
+   "hercules": [
+    6,
+    9
+   ]
+  }
+ },
+ "laocoon-argonaut": {
+  "src": {
+   "csk": [
+    58
+   ],
+   "aeneid": [
+    5
+   ]
+  }
+ },
+ "oeneus-son": {
+  "src": {
+   "ovid": [
+    16,
+    18
+   ],
+   "iliad": [
+    11,
+    14
+   ],
+   "morford": [
+    8
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "europa-daughter": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "ovid": [
+    5,
+    6
+   ],
+   "iliad": [
+    19
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "mermerus": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "iliad": [
+    20
+   ],
+   "odyssey": [
+    3
+   ]
+  }
+ },
+ "pheres-jason": {
+  "src": {
+   "ovid": [
+    14,
+    16
+   ],
+   "odyssey": [
+    13
+   ],
+   "aeneid": [
+    27
+   ],
+   "morford": [
+    4,
+    5
+   ]
+  }
+ },
+ "orithyia": {
+  "src": {
+   "ovid": [
+    13
+   ]
+  }
+ },
+ "chione": {
+  "src": {
+   "ovid": [
+    23
+   ]
+  }
+ },
+ "cleopatra-boreas": {
+  "src": {
+   "iliad": [
+    14
+   ],
+   "morford": [
+    3
+   ]
+  }
+ },
+ "plexippus": {
+  "src": {
+   "ovid": [
+    16,
+    17
+   ]
+  }
+ },
+ "aphareus": {
+  "src": {
+   "csk": [
+    54
+   ],
+   "ovid": [
+    16,
+    25
+   ],
+   "iliad": [
+    13,
+    18
+   ]
+  }
+ },
+ "arene": {
+  "src": {
+   "iliad": [
+    4
+   ]
+  }
+ },
+ "lynceus-argonaut": {
+  "src": {
+   "csk": [
+    41,
+    45
+   ],
+   "ovid": [
+    16
+   ],
+   "aeneid": [
+    25
+   ],
+   "morford": [
+    1
+   ]
+  }
+ },
+ "leucippus": {
+  "src": {
+   "ovid": [
+    16
+   ]
+  }
+ },
+ "phoebe-leucippides": {
+  "src": {
+   "morford": [
+    2
+   ]
+  }
+ },
+ "latinus": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    18,
+    19
+   ]
+  }
+ },
+ "melanion": {
+  "src": {
+   "ovid": [
+    22
+   ],
+   "morford": [
+    6
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "agrius": {
+  "src": {
+   "iliad": [
+    19
+   ],
+   "morford": [
+    6
+   ]
+  }
+ },
+ "gorgophone-oeneus": {
+  "src": {
+   "ovid": [
+    16,
+    18
+   ],
+   "iliad": [
+    11,
+    14
+   ],
+   "morford": [
+    8
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "melas": {
+  "src": {
+   "iliad": [
+    19
+   ]
+  }
+ },
+ "oeneus": {
+  "src": {
+   "ovid": [
+    16,
+    18
+   ],
+   "iliad": [
+    11,
+    14
+   ],
+   "morford": [
+    8
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "porthaon": {
+  "src": {
+   "ovid": [
+    16
+   ]
+  }
+ },
+ "althaea": {
+  "src": {
+   "ovid": [
+    17
+   ],
+   "iliad": [
+    14
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "plexippus-thestius": {
+  "src": {
+   "ovid": [
+    16,
+    17
+   ]
+  }
+ },
+ "toxeus": {
+  "src": {
+   "ovid": [
+    16,
+    17
+   ]
+  }
+ },
+ "iasus": {
+  "src": {
+   "ovid": [
+    22
+   ],
+   "iliad": [
+    20
+   ],
+   "odyssey": [
+    13,
+    19
+   ],
+   "aeneid": [
+    14,
+    31
+   ]
+  }
+ },
+ "parthenopaeus": {
+  "src": {
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    5,
+    7
+   ]
+  }
+ },
+ "rhadamanthys": {
+  "src": {
+   "csk": [
+    51
+   ],
+   "ovid": [
+    20
+   ],
+   "iliad": [
+    19
+   ],
+   "odyssey": [
+    9
+   ],
+   "aeneid": [
+    16
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "sarpedon-crete": {
+  "src": {
+   "csk": [
+    55,
+    57
+   ],
+   "ovid": [
+    20,
+    26
+   ],
+   "iliad": [
+    6,
+    9
+   ],
+   "aeneid": [
+    25,
+    26
+   ],
+   "morford": [
+    8
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "phoenix (son of Agenor)": {
+  "src": {
+   "csk": [
+    55,
+    56
+   ],
+   "ovid": [
+    16,
+    31
+   ],
+   "iliad": [
+    13,
+    14
+   ],
+   "morford": [
+    9
+   ]
+  }
+ },
+ "phoenix-agenor": {
+  "src": {
+   "csk": [
+    55,
+    56
+   ],
+   "ovid": [
+    16,
+    31
+   ],
+   "iliad": [
+    13,
+    14
+   ],
+   "morford": [
+    9
+   ]
+  }
+ },
+ "androgeus": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "aeneid": [
+    6,
+    15
+   ]
+  }
+ },
+ "clymene-catreus": {
+  "src": {
+   "ovid": [
+    3,
+    4
+   ],
+   "iliad": [
+    6
+   ],
+   "odyssey": [
+    13
+   ],
+   "morford": [
+    1,
+    5
+   ]
+  }
+ },
+ "medus": {
+  "src": {
+   "csk": [
+    43
+   ]
+  }
+ },
+ "crommyonian-sow": {
+  "src": {
+   "ovid": [
+    14
+   ]
+  }
+ },
+ "dia": {
+  "src": {
+   "csk": [
+    38
+   ],
+   "ovid": [
+    7,
+    16
+   ],
+   "iliad": [
+    19
+   ],
+   "morford": [
+    14
+   ]
+  }
+ },
+ "eioneus": {
+  "src": {
+   "iliad": [
+    11,
+    15
+   ],
+   "morford": [
+    5,
+    14
+   ]
+  }
+ },
+ "ixion": {
+  "src": {
+   "csk": [
+    39
+   ],
+   "ovid": [
+    9,
+    16
+   ],
+   "iliad": [
+    19
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    14
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "hippodamia-lapith": {
+  "src": {
+   "csk": [
+    8,
+    39
+   ],
+   "ovid": [
+    25
+   ],
+   "odyssey": [
+    24
+   ]
+  }
+ },
+ "polypoetes": {
+  "src": {
+   "iliad": [
+    5,
+    10
+   ]
+  }
+ },
+ "demophon": {
+  "src": {
+   "csk": [
+    34,
+    39
+   ],
+   "morford": [
+    4,
+    13
+   ]
+  }
+ },
+ "cecrops": {
+  "src": {
+   "ovid": [
+    4
+   ]
+  }
+ },
+ "erichthonius": {
+  "src": {
+   "ovid": [
+    4,
+    5
+   ],
+   "iliad": [
+    26
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "pandion-son": {
+  "src": {
+   "csk": [
+    31,
+    38
+   ],
+   "ovid": [
+    13
+   ],
+   "iliad": [
+    17
+   ]
+  }
+ },
+ "erechtheus": {
+  "src": {
+   "csk": [
+    11
+   ],
+   "ovid": [
+    13,
+    15
+   ]
+  }
+ },
+ "harmonia": {
+  "src": {
+   "ovid": [
+    6,
+    9
+   ],
+   "morford": [
+    6,
+    7
+   ]
+  }
+ },
+ "polydorus-cadmus": {
+  "src": {
+   "csk": [
+    58
+   ],
+   "ovid": [
+    26
+   ],
+   "iliad": [
+    26,
+    28
+   ],
+   "aeneid": [
+    7
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "melicertes": {
+  "src": {
+   "ovid": [
+    9
+   ]
+  }
+ },
+ "learchus": {
+  "src": {
+   "ovid": [
+    9
+   ]
+  }
+ },
+ "echion-thebes": {
+  "src": {
+   "ovid": [
+    6,
+    7
+   ]
+  }
+ },
+ "dragon-thebes": {
+  "src": {
+   "csk": [
+    4,
+    17
+   ],
+   "ovid": [
+    5,
+    13
+   ],
+   "morford": [
+    1,
+    4
+   ],
+   "guide": [
+    5
+   ],
+   "jason": [
+    8
+   ],
+   "labors": [
+    18
+   ]
+  }
+ },
+ "autonoe": {
+  "src": {
+   "ovid": [
+    6,
+    7
+   ],
+   "odyssey": [
+    20
+   ]
+  }
+ },
+ "eurydice-hamadryad": {
+  "src": {
+   "ovid": [
+    20,
+    22
+   ],
+   "odyssey": [
+    5
+   ],
+   "morford": [
+    5,
+    6
+   ]
+  }
+ },
+ "colonus": {
+  "src": {
+   "csk": [
+    39
+   ]
+  }
+ },
+ "polybus": {
+  "src": {
+   "iliad": [
+    15
+   ],
+   "odyssey": [
+    4,
+    6
+   ]
+  }
+ },
+ "merope-corinth": {
+  "src": {
+   "csk": [
+    19
+   ],
+   "iliad": [
+    10
+   ],
+   "morford": [
+    4
+   ]
+  }
+ },
+ "antigone": {
+  "src": {
+   "ovid": [
+    12
+   ],
+   "morford": [
+    4,
+    6
+   ]
+  }
+ },
+ "ismene": {
+  "src": {
+   "ovid": [
+    3
+   ]
+  }
+ },
+ "haemon": {
+  "src": {
+   "iliad": [
+    7,
+    24
+   ],
+   "aeneid": [
+    25,
+    27
+   ]
+  }
+ },
+ "everes": {
+  "src": {
+   "ovid": [
+    6
+   ]
+  }
+ },
+ "manto": {
+  "src": {
+   "ovid": [
+    12
+   ],
+   "aeneid": [
+    26
+   ]
+  }
+ },
+ "periboea": {
+  "src": {
+   "iliad": [
+    27
+   ],
+   "odyssey": [
+    8
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "oicles": {
+  "src": {
+   "ovid": [
+    17
+   ],
+   "hercules": [
+    14
+   ]
+  }
+ },
+ "aristomachus": {
+  "src": {
+   "morford": [
+    14,
+    15
+   ]
+  }
+ },
+ "arsinoe": {
+  "src": {
+   "morford": [
+    7
+   ]
+  }
+ },
+ "acarnan": {
+  "src": {
+   "ovid": [
+    19
+   ]
+  }
+ },
+ "achelous": {
+  "src": {
+   "csk": [
+    50
+   ],
+   "ovid": [
+    11,
+    17
+   ],
+   "hercules": [
+    15,
+    16
+   ]
+  }
+ },
+ "callirhoe-alcmaeon": {
+  "src": {
+   "morford": [
+    3
+   ]
+  }
+ },
+ "amphilochus": {
+  "src": {
+   "morford": [
+    7
+   ]
+  }
+ },
+ "euryalus-epigoni": {
+  "src": {
+   "iliad": [
+    3,
+    10
+   ],
+   "odyssey": [
+    9,
+    10
+   ],
+   "aeneid": [
+    12,
+    23
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "mecisteus": {
+  "src": {
+   "iliad": [
+    3,
+    10
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "promachus": {
+  "src": {
+   "iliad": [
+    20
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "thersander": {
+  "src": {
+   "morford": [
+    4,
+    7
+   ]
+  }
+ },
+ "tisamenus": {
+  "src": {
+   "csk": [
+    52
+   ],
+   "morford": [
+    15
+   ]
+  }
+ },
+ "pisa": {
+  "src": {
+   "aeneid": [
+    26
+   ]
+  }
+ },
+ "hippodamia": {
+  "src": {
+   "csk": [
+    8,
+    39
+   ],
+   "ovid": [
+    25
+   ],
+   "odyssey": [
+    24
+   ]
+  }
+ },
+ "oenomaus": {
+  "src": {
+   "csk": [
+    8
+   ],
+   "iliad": [
+    17,
+    18
+   ]
+  }
+ },
+ "thyestes": {
+  "src": {
+   "iliad": [
+    2
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "aerope": {
+  "src": {
+   "guide": [
+    2
+   ]
+  }
+ },
+ "broteas": {
+  "src": {
+   "ovid": [
+    10,
+    25
+   ]
+  }
+ },
+ "aeacus": {
+  "src": {
+   "ovid": [
+    15,
+    20
+   ],
+   "iliad": [
+    21
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "phocus": {
+  "src": {
+   "ovid": [
+    15,
+    16
+   ]
+  }
+ },
+ "pheres": {
+  "src": {
+   "ovid": [
+    14,
+    16
+   ],
+   "odyssey": [
+    13
+   ],
+   "aeneid": [
+    27
+   ],
+   "morford": [
+    4,
+    5
+   ]
+  }
+ },
+ "alcmene": {
+  "src": {
+   "csk": [
+    51
+   ],
+   "ovid": [
+    12,
+    19
+   ],
+   "iliad": [
+    19
+   ],
+   "odyssey": [
+    4,
+    13
+   ],
+   "guide": [
+    2,
+    4
+   ],
+   "hercules": [
+    2,
+    3
+   ]
+  }
+ },
+ "iphicles": {
+  "src": {
+   "csk": [
+    47
+   ],
+   "morford": [
+    5,
+    12
+   ],
+   "guide": [
+    4
+   ],
+   "hercules": [
+    2,
+    3
+   ]
+  }
+ },
+ "alcathous": {
+  "src": {
+   "iliad": [
+    18
+   ]
+  }
+ },
+ "eurypylus-son": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "iliad": [
+    5,
+    8
+   ],
+   "odyssey": [
+    13
+   ],
+   "aeneid": [
+    5
+   ]
+  }
+ },
+ "alcaeus": {
+  "src": {
+   "csk": [
+    47
+   ],
+   "morford": [
+    11
+   ],
+   "hercules": [
+    2
+   ],
+   "labors": [
+    14
+   ]
+  }
+ },
+ "anaxo": {
+  "src": {
+   "morford": [
+    11
+   ]
+  }
+ },
+ "alcyone-perieres": {
+  "src": {
+   "ovid": [
+    14,
+    24
+   ],
+   "iliad": [
+    14
+   ]
+  }
+ },
+ "sthenelus": {
+  "src": {
+   "csk": [
+    47
+   ],
+   "ovid": [
+    4,
+    19
+   ],
+   "iliad": [
+    3,
+    7
+   ],
+   "aeneid": [
+    5,
+    31
+   ],
+   "morford": [
+    6,
+    7
+   ],
+   "labors": [
+    14
+   ]
+  }
+ },
+ "nicippe": {
+  "src": {
+   "iliad": [
+    25
+   ]
+  }
+ },
+ "perimedes": {
+  "src": {
+   "iliad": [
+    21
+   ],
+   "odyssey": [
+    12,
+    14
+   ]
+  }
+ },
+ "hodites": {
+  "src": {
+   "ovid": [
+    10,
+    25
+   ]
+  }
+ },
+ "pholoe": {
+  "src": {
+   "aeneid": [
+    12
+   ]
+  }
+ },
+ "peloponnese": {
+  "src": {
+   "csk": [
+    8,
+    45
+   ],
+   "morford": [
+    14,
+    15
+   ],
+   "labors": [
+    20
+   ]
+  }
+ },
+ "heraclidae": {
+  "src": {
+   "csk": [
+    39,
+    52
+   ],
+   "morford": [
+    14,
+    15
+   ]
+  }
+ },
+ "melaneus": {
+  "src": {
+   "ovid": [
+    6,
+    10
+   ],
+   "odyssey": [
+    25
+   ]
+  }
+ },
+ "agelaus": {
+  "src": {
+   "iliad": [
+    13,
+    16
+   ],
+   "odyssey": [
+    23,
+    24
+   ]
+  }
+ },
+ "lamus": {
+  "src": {
+   "ovid": [
+    29
+   ],
+   "odyssey": [
+    11
+   ]
+  }
+ },
+ "taenarum": {
+  "src": {
+   "ovid": [
+    20
+   ]
+  }
+ },
+ "bucolus": {
+  "src": {
+   "iliad": [
+    20
+   ]
+  }
+ },
+ "cyrene-thrace": {
+  "src": {
+   "csk": [
+    23
+   ],
+   "morford": [
+    3
+   ],
+   "jason": [
+    9
+   ]
+  }
+ },
+ "amyntor": {
+  "src": {
+   "ovid": [
+    16,
+    25
+   ],
+   "iliad": [
+    14,
+    15
+   ]
+  }
+ },
+ "astydamia-hercules": {
+  "src": {
+   "morford": [
+    4
+   ]
+  }
+ },
+ "licymnius": {
+  "src": {
+   "iliad": [
+    4
+   ]
+  }
+ },
+ "aegimius": {
+  "src": {
+   "morford": [
+    14
+   ]
+  }
+ },
+ "cleodaeus": {
+  "src": {
+   "morford": [
+    14
+   ]
+  }
+ },
+ "echemus": {
+  "src": {
+   "csk": [
+    52
+   ],
+   "morford": [
+    14
+   ]
+  }
+ },
+ "ceyx-trachis": {
+  "src": {
+   "csk": [
+    51
+   ],
+   "ovid": [
+    14,
+    23
+   ]
+  }
+ },
+ "isander": {
+  "src": {
+   "iliad": [
+    10
+   ]
+  }
+ },
+ "solymi": {
+  "src": {
+   "iliad": [
+    10
+   ]
+  }
+ },
+ "oedipus-sphinx": {
+  "src": {
+   "ovid": [
+    15
+   ]
+  }
+ },
+ "antigone-myth": {
+  "src": {
+   "ovid": [
+    12
+   ],
+   "morford": [
+    4,
+    6
+   ]
+  }
+ },
+ "proetides": {
+  "src": {
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "attica": {
+  "src": {
+   "csk": [
+    11,
+    31
+   ],
+   "morford": [
+    12
+   ]
+  }
+ },
+ "cephalus": {
+  "src": {
+   "csk": [
+    3
+   ],
+   "ovid": [
+    5,
+    13
+   ],
+   "morford": [
+    2
+   ]
+  }
+ },
+ "procris": {
+  "src": {
+   "csk": [
+    3
+   ],
+   "ovid": [
+    13,
+    15
+   ],
+   "odyssey": [
+    13
+   ],
+   "aeneid": [
+    16
+   ]
+  }
+ },
+ "calydonians": {
+  "src": {
+   "csk": [
+    39
+   ],
+   "ovid": [
+    16
+   ],
+   "iliad": [
+    14
+   ],
+   "morford": [
+    4
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "euneus": {
+  "src": {
+   "iliad": [
+    12,
+    27
+   ],
+   "aeneid": [
+    30
+   ]
+  }
+ },
+ "thoas-euneus": {
+  "src": {
+   "csk": [
+    41
+   ],
+   "iliad": [
+    4,
+    8
+   ],
+   "odyssey": [
+    16
+   ],
+   "aeneid": [
+    5,
+    27
+   ],
+   "morford": [
+    14
+   ],
+   "jason": [
+    4
+   ]
+  }
+ },
+ "glauce": {
+  "src": {
+   "csk": [
+    43
+   ],
+   "ovid": [
+    14
+   ],
+   "guide": [
+    5
+   ],
+   "jason": [
+    13
+   ]
+  }
+ },
+ "creon-corinth": {
+  "src": {
+   "csk": [
+    43,
+    47
+   ],
+   "ovid": [
+    14
+   ],
+   "iliad": [
+    13,
+    17
+   ],
+   "odyssey": [
+    13
+   ],
+   "morford": [
+    6
+   ],
+   "jason": [
+    13
+   ],
+   "hercules": [
+    7
+   ]
+  }
+ },
+ "autolycus": {
+  "src": {
+   "ovid": [
+    18,
+    23
+   ],
+   "iliad": [
+    15
+   ],
+   "odyssey": [
+    12,
+    21
+   ],
+   "hercules": [
+    6
+   ]
+  }
+ },
+ "iobates": {
+  "src": {
+   "iliad": [
+    10
+   ]
+  }
+ },
+ "laodamia": {
+  "src": {
+   "csk": [
+    56
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    8,
+    9
+   ]
+  }
+ },
+ "stheneboea": {
+  "src": {
+   "iliad": [
+    10
+   ]
+  }
+ },
+ "lycaon": {
+  "src": {
+   "csk": [
+    7
+   ],
+   "ovid": [
+    1,
+    2
+   ],
+   "iliad": [
+    5,
+    6
+   ],
+   "aeneid": [
+    23,
+    28
+   ],
+   "morford": [
+    1
+   ]
+  }
+ },
+ "pierus": {
+  "src": {
+   "ovid": [
+    10
+   ],
+   "morford": [
+    2,
+    5
+   ]
+  }
+ },
+ "orchomenus": {
+  "src": {
+   "csk": [
+    47
+   ],
+   "ovid": [
+    7,
+    27
+   ],
+   "iliad": [
+    3,
+    4
+   ],
+   "odyssey": [
+    13
+   ]
+  }
+ },
+ "elatus": {
+  "src": {
+   "ovid": [
+    4,
+    25
+   ],
+   "iliad": [
+    10
+   ],
+   "odyssey": [
+    24
+   ]
+  }
+ },
+ "polyphemus-argonaut": {
+  "src": {
+   "csk": [
+    60
+   ],
+   "ovid": [
+    27,
+    28
+   ],
+   "iliad": [
+    2
+   ],
+   "odyssey": [
+    3,
+    4
+   ],
+   "aeneid": [
+    9
+   ],
+   "morford": [
+    10,
+    11
+   ],
+   "guide": [
+    9
+   ]
+  }
+ },
+ "icarius-sparta": {
+  "src": {
+   "csk": [
+    31
+   ],
+   "ovid": [
+    12,
+    22
+   ],
+   "odyssey": [
+    3,
+    4
+   ]
+  }
+ },
+ "thoas-icarius": {
+  "src": {
+   "csk": [
+    41
+   ],
+   "iliad": [
+    4,
+    8
+   ],
+   "odyssey": [
+    16
+   ],
+   "aeneid": [
+    5,
+    27
+   ],
+   "morford": [
+    14
+   ],
+   "jason": [
+    4
+   ]
+  }
+ },
+ "iphthime": {
+  "src": {
+   "odyssey": [
+    7
+   ]
+  }
+ },
+ "hippothoe-mestor": {
+  "src": {
+   "morford": [
+    11
+   ]
+  }
+ },
+ "mestor": {
+  "src": {
+   "morford": [
+    11
+   ]
+  }
+ },
+ "eurydice-orpheus": {
+  "src": {
+   "ovid": [
+    20,
+    22
+   ],
+   "odyssey": [
+    5
+   ],
+   "morford": [
+    5,
+    6
+   ]
+  }
+ },
+ "orpheus-eurydice": {
+  "src": {
+   "ovid": [
+    20
+   ]
+  }
+ },
+ "salmoneus": {
+  "src": {
+   "odyssey": [
+    13
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    5
+   ],
+   "jason": [
+    2
+   ]
+  }
+ },
+ "neleus": {
+  "src": {
+   "csk": [
+    50,
+    55
+   ],
+   "ovid": [
+    25
+   ],
+   "iliad": [
+    2
+   ],
+   "odyssey": [
+    13
+   ],
+   "morford": [
+    5,
+    8
+   ]
+  }
+ },
+ "perieres": {
+  "src": {
+   "iliad": [
+    21
+   ]
+  }
+ },
+ "oebalus": {
+  "src": {
+   "aeneid": [
+    20
+   ]
+  }
+ },
+ "agenor-thestius": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "ovid": [
+    3,
+    5
+   ],
+   "iliad": [
+    8,
+    15
+   ]
+  }
+ },
+ "thestius": {
+  "src": {
+   "ovid": [
+    16
+   ]
+  }
+ },
+ "hypermnestra-thestius": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "morford": [
+    1
+   ]
+  }
+ },
+ "hippocoon": {
+  "src": {
+   "csk": [
+    50
+   ],
+   "ovid": [
+    16,
+    17
+   ],
+   "iliad": [
+    15
+   ],
+   "aeneid": [
+    13
+   ]
+  }
+ },
+ "asopus": {
+  "src": {
+   "ovid": [
+    12
+   ],
+   "odyssey": [
+    13
+   ]
+  }
+ },
+ "mount-ida": {
+  "src": {
+   "iliad": [
+    11
+   ],
+   "hercules": [
+    6,
+    15
+   ],
+   "labors": [
+    8
+   ],
+   "ages": [
+    3
+   ]
+  }
+ },
+ "myrmidons": {
+  "src": {
+   "csk": [
+    56
+   ],
+   "ovid": [
+    15
+   ],
+   "iliad": [
+    4,
+    21
+   ]
+  }
+ },
+ "apollonians": {
+  "src": {
+   "iliad": [
+    5
+   ]
+  }
+ },
+ "pandarus": {
+  "src": {
+   "iliad": [
+    5,
+    7
+   ],
+   "aeneid": [
+    13,
+    25
+   ]
+  }
+ },
+ "dardanus": {
+  "src": {
+   "iliad": [
+    5,
+    26
+   ],
+   "aeneid": [
+    7,
+    16
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "erichthonius-troy": {
+  "src": {
+   "ovid": [
+    4,
+    5
+   ],
+   "iliad": [
+    26
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "tros": {
+  "src": {
+   "iliad": [
+    8,
+    26
+   ],
+   "morford": [
+    3,
+    6
+   ]
+  }
+ },
+ "ganymede": {
+  "src": {
+   "csk": [
+    10
+   ],
+   "ovid": [
+    21
+   ],
+   "iliad": [
+    8,
+    26
+   ],
+   "aeneid": [
+    12
+   ],
+   "morford": [
+    3,
+    8
+   ],
+   "hercules": [
+    14
+   ]
+  }
+ },
+ "ilus": {
+  "src": {
+   "iliad": [
+    15,
+    26
+   ],
+   "odyssey": [
+    3
+   ],
+   "aeneid": [
+    27
+   ],
+   "morford": [
+    6,
+    8
+   ]
+  }
+ },
+ "assaracus": {
+  "src": {
+   "iliad": [
+    26
+   ],
+   "aeneid": [
+    16,
+    17
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "capys": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "iliad": [
+    26
+   ],
+   "aeneid": [
+    2,
+    5
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "tithonus": {
+  "src": {
+   "csk": [
+    3,
+    23
+   ],
+   "ovid": [
+    20
+   ],
+   "iliad": [
+    26
+   ],
+   "morford": [
+    9
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "arisbe": {
+  "src": {
+   "iliad": [
+    5,
+    10
+   ],
+   "morford": [
+    7
+   ]
+  }
+ },
+ "dymas": {
+  "src": {
+   "iliad": [
+    23
+   ],
+   "odyssey": [
+    8
+   ],
+   "aeneid": [
+    6
+   ]
+  }
+ },
+ "andromache": {
+  "src": {
+   "csk": [
+    54,
+    57
+   ],
+   "iliad": [
+    11,
+    13
+   ],
+   "aeneid": [
+    8
+   ],
+   "morford": [
+    10
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "eetion": {
+  "src": {
+   "ovid": [
+    24
+   ],
+   "iliad": [
+    2,
+    11
+   ]
+  }
+ },
+ "astyanax": {
+  "src": {
+   "csk": [
+    54,
+    57
+   ],
+   "ovid": [
+    26
+   ],
+   "iliad": [
+    11,
+    28
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "troilus": {
+  "src": {
+   "aeneid": [
+    3
+   ]
+  }
+ },
+ "pammon": {
+  "src": {
+   "iliad": [
+    31
+   ]
+  }
+ },
+ "antiphus": {
+  "src": {
+   "iliad": [
+    4,
+    6
+   ],
+   "odyssey": [
+    4,
+    19
+   ]
+  }
+ },
+ "hipponous-priam": {
+  "src": {
+   "iliad": [
+    16
+   ],
+   "morford": [
+    6
+   ]
+  }
+ },
+ "clytius": {
+  "src": {
+   "ovid": [
+    10
+   ],
+   "iliad": [
+    6,
+    16
+   ],
+   "odyssey": [
+    17
+   ],
+   "aeneid": [
+    25,
+    26
+   ]
+  }
+ },
+ "silvius": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    17
+   ]
+  }
+ },
+ "cycnus-trojan": {
+  "src": {
+   "csk": [
+    50
+   ],
+   "ovid": [
+    4,
+    14
+   ],
+   "aeneid": [
+    26
+   ],
+   "morford": [
+    9,
+    12
+   ]
+  }
+ },
+ "panthous": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "iliad": [
+    6,
+    21
+   ]
+  }
+ },
+ "polydamas": {
+  "src": {
+   "iliad": [
+    15,
+    17
+   ]
+  }
+ },
+ "iliad-book-5": {
+  "src": {
+   "csk": [
+    24,
+    55
+   ],
+   "ovid": [
+    26,
+    32
+   ],
+   "iliad": [
+    1,
+    3
+   ],
+   "morford": [
+    9
+   ]
+  }
+ },
+ "eumelus": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "iliad": [
+    5,
+    28
+   ],
+   "odyssey": [
+    7
+   ],
+   "aeneid": [
+    14
+   ],
+   "morford": [
+    4
+   ]
+  }
+ },
+ "menestheus": {
+  "src": {
+   "csk": [
+    39
+   ],
+   "iliad": [
+    3,
+    7
+   ]
+  }
+ },
+ "iphianassa": {
+  "src": {
+   "iliad": [
+    13
+   ]
+  }
+ },
+ "euphorbus": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "iliad": [
+    23
+   ]
+  }
+ },
+ "megapenthes": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "odyssey": [
+    5,
+    16
+   ]
+  }
+ },
+ "chrysothemis": {
+  "src": {
+   "iliad": [
+    13
+   ]
+  }
+ },
+ "erigone": {
+  "src": {
+   "csk": [
+    31
+   ],
+   "ovid": [
+    12,
+    22
+   ]
+  }
+ },
+ "phoenix": {
+  "src": {
+   "csk": [
+    55,
+    56
+   ],
+   "ovid": [
+    16,
+    31
+   ],
+   "iliad": [
+    13,
+    14
+   ],
+   "morford": [
+    9
+   ]
+  }
+ },
+ "ereuthalion": {
+  "src": {
+   "iliad": [
+    7,
+    12
+   ]
+  }
+ },
+ "polycaste": {
+  "src": {
+   "odyssey": [
+    5
+   ]
+  }
+ },
+ "teucer": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "iliad": [
+    5,
+    10
+   ],
+   "aeneid": [
+    4,
+    7
+   ],
+   "hercules": [
+    14
+   ]
+  }
+ },
+ "periboea-salamis": {
+  "src": {
+   "iliad": [
+    27
+   ],
+   "odyssey": [
+    8
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "rhodes": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "iliad": [
+    4,
+    31
+   ]
+  }
+ },
+ "tlepolemus": {
+  "src": {
+   "ovid": [
+    25
+   ],
+   "iliad": [
+    4,
+    9
+   ]
+  }
+ },
+ "halitherses": {
+  "src": {
+   "odyssey": [
+    4,
+    19
+   ]
+  }
+ },
+ "mentor": {
+  "src": {
+   "iliad": [
+    17
+   ],
+   "odyssey": [
+    4,
+    5
+   ]
+  }
+ },
+ "aeolia": {
+  "src": {
+   "ovid": [
+    28,
+    29
+   ],
+   "odyssey": [
+    11
+   ],
+   "aeneid": [
+    2
+   ],
+   "morford": [
+    5
+   ]
+  }
+ },
+ "odyssey-book-6": {
+  "src": {
+   "csk": [
+    48,
+    53
+   ],
+   "ovid": [
+    4,
+    20
+   ],
+   "odyssey": [
+    1,
+    15
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    10
+   ],
+   "jason": [
+    10
+   ]
+  }
+ },
+ "maera": {
+  "src": {
+   "ovid": [
+    14
+   ],
+   "odyssey": [
+    13
+   ]
+  }
+ },
+ "lampetie": {
+  "src": {
+   "ovid": [
+    4
+   ],
+   "odyssey": [
+    14
+   ]
+  }
+ },
+ "phaethusa": {
+  "src": {
+   "ovid": [
+    4
+   ],
+   "odyssey": [
+    14
+   ]
+  }
+ },
+ "phoenician-woman": {
+  "src": {
+   "odyssey": [
+    17
+   ]
+  }
+ },
+ "theoclymenus": {
+  "src": {
+   "odyssey": [
+    17,
+    19
+   ]
+  }
+ },
+ "epirus": {
+  "src": {
+   "csk": [
+    54,
+    59
+   ],
+   "ovid": [
+    27,
+    31
+   ],
+   "morford": [
+    10
+   ]
+  }
+ },
+ "melanthius": {
+  "src": {
+   "iliad": [
+    10
+   ],
+   "odyssey": [
+    19,
+    23
+   ]
+  }
+ },
+ "melantho": {
+  "src": {
+   "ovid": [
+    12
+   ],
+   "odyssey": [
+    21
+   ]
+  }
+ },
+ "odyssey-book-17": {
+  "src": {
+   "csk": [
+    48,
+    53
+   ],
+   "ovid": [
+    4,
+    20
+   ],
+   "odyssey": [
+    1,
+    15
+   ],
+   "aeneid": [
+    16
+   ],
+   "morford": [
+    10
+   ],
+   "jason": [
+    10
+   ]
+  }
+ },
+ "irus": {
+  "src": {
+   "csk": [
+    61
+   ],
+   "odyssey": [
+    20
+   ]
+  }
+ },
+ "phthia": {
+  "src": {
+   "csk": [
+    59
+   ],
+   "iliad": [
+    4,
+    14
+   ],
+   "morford": [
+    10
+   ]
+  }
+ },
+ "medon": {
+  "src": {
+   "ovid": [
+    7,
+    25
+   ],
+   "iliad": [
+    5,
+    19
+   ],
+   "odyssey": [
+    7,
+    25
+   ],
+   "aeneid": [
+    16
+   ]
+  }
+ },
+ "augustus": {
+  "src": {
+   "ovid": [
+    32
+   ],
+   "aeneid": [
+    17,
+    23
+   ]
+  }
+ },
+ "heroines": {
+  "src": {
+   "csk": [
+    61
+   ]
+  }
+ },
+ "clytoneus": {
+  "src": {
+   "odyssey": [
+    9
+   ]
+  }
+ },
+ "halius": {
+  "src": {
+   "ovid": [
+    26
+   ],
+   "iliad": [
+    9
+   ],
+   "odyssey": [
+    9,
+    10
+   ],
+   "aeneid": [
+    25
+   ]
+  }
+ },
+ "antiphates": {
+  "src": {
+   "ovid": [
+    29
+   ],
+   "iliad": [
+    17
+   ],
+   "odyssey": [
+    11
+   ],
+   "aeneid": [
+    25
+   ]
+  }
+ },
+ "laertes": {
+  "src": {
+   "csk": [
+    55,
+    61
+   ],
+   "ovid": [
+    16,
+    26
+   ],
+   "iliad": [
+    2
+   ],
+   "odyssey": [
+    4,
+    7
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "ciconians": {
+  "src": {
+   "iliad": [
+    23
+   ],
+   "odyssey": [
+    10
+   ]
+  }
+ },
+ "anticleia": {
+  "src": {
+   "ovid": [
+    26
+   ],
+   "odyssey": [
+    12,
+    13
+   ]
+  }
+ },
+ "ctimene": {
+  "src": {
+   "odyssey": [
+    17
+   ]
+  }
+ },
+ "eurymachus": {
+  "src": {
+   "odyssey": [
+    4,
+    7
+   ]
+  }
+ },
+ "ctesippus": {
+  "src": {
+   "odyssey": [
+    23,
+    24
+   ]
+  }
+ },
+ "polytherses": {
+  "src": {
+   "odyssey": [
+    24
+   ]
+  }
+ },
+ "amphinomus": {
+  "src": {
+   "odyssey": [
+    18,
+    20
+   ]
+  }
+ },
+ "ctesius-syros": {
+  "src": {
+   "odyssey": [
+    17
+   ]
+  }
+ },
+ "philoetius": {
+  "src": {
+   "odyssey": [
+    23,
+    24
+   ]
+  }
+ },
+ "eurycleia": {
+  "src": {
+   "odyssey": [
+    4,
+    7
+   ]
+  }
+ },
+ "elpenor": {
+  "src": {
+   "ovid": [
+    29
+   ],
+   "odyssey": [
+    12,
+    14
+   ]
+  }
+ },
+ "africa": {
+  "src": {
+   "csk": [
+    44
+   ],
+   "ovid": [
+    10
+   ]
+  }
+ },
+ "demodocus": {
+  "src": {
+   "csk": [
+    60
+   ],
+   "odyssey": [
+    9,
+    10
+   ],
+   "aeneid": [
+    27
+   ]
+  }
+ },
+ "phemius-bard": {
+  "src": {
+   "odyssey": [
+    3,
+    25
+   ]
+  }
+ },
+ "rhexenor": {
+  "src": {
+   "ovid": [
+    29
+   ],
+   "odyssey": [
+    8,
+    9
+   ]
+  }
+ },
+ "nausithous": {
+  "src": {
+   "odyssey": [
+    8,
+    10
+   ]
+  }
+ },
+ "periboea-nausithous": {
+  "src": {
+   "iliad": [
+    27
+   ],
+   "odyssey": [
+    8
+   ],
+   "morford": [
+    8
+   ]
+  }
+ },
+ "belus-tyre": {
+  "src": {
+   "csk": [
+    45
+   ],
+   "ovid": [
+    8
+   ],
+   "aeneid": [
+    4,
+    5
+   ]
+  }
+ },
+ "iarbas": {
+  "src": {
+   "aeneid": [
+    9
+   ]
+  }
+ },
+ "glaucus-sibyl": {
+  "src": {
+   "csk": [
+    55
+   ],
+   "ovid": [
+    27,
+    28
+   ],
+   "iliad": [
+    6,
+    10
+   ],
+   "aeneid": [
+    14,
+    15
+   ],
+   "morford": [
+    4,
+    8
+   ]
+  }
+ },
+ "aricia": {
+  "src": {
+   "ovid": [
+    29,
+    31
+   ],
+   "aeneid": [
+    20
+   ]
+  }
+ },
+ "actium": {
+  "src": {
+   "ovid": [
+    27
+   ],
+   "aeneid": [
+    8,
+    23
+   ]
+  }
+ },
+ "medon-athens": {
+  "src": {
+   "ovid": [
+    7,
+    25
+   ],
+   "iliad": [
+    5,
+    19
+   ],
+   "odyssey": [
+    7,
+    25
+   ],
+   "aeneid": [
+    16
+   ]
+  }
+ },
+ "canens": {
+  "src": {
+   "ovid": [
+    29,
+    31
+   ]
+  }
+ },
+ "pomona": {
+  "src": {
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "vertumnus": {
+  "src": {
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "vertumnus-pomona": {
+  "src": {
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "daunus": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    26,
+    33
+   ],
+   "morford": [
+    10
+   ]
+  }
+ },
+ "venilia": {
+  "src": {
+   "ovid": [
+    29
+   ],
+   "aeneid": [
+    26
+   ]
+  }
+ },
+ "juturna": {
+  "src": {
+   "aeneid": [
+    25,
+    27
+   ]
+  }
+ },
+ "italy": {
+  "src": {
+   "csk": [
+    22,
+    55
+   ],
+   "ovid": [
+    28,
+    29
+   ],
+   "aeneid": [
+    1,
+    7
+   ],
+   "morford": [
+    8,
+    10
+   ],
+   "hercules": [
+    13
+   ]
+  }
+ },
+ "rhea-silvia": {
+  "src": {
+   "aeneid": [
+    17
+   ]
+  }
+ },
+ "she-wolf": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "acron": {
+  "src": {
+   "aeneid": [
+    28
+   ]
+  }
+ },
+ "palatine": {
+  "src": {
+   "ovid": [
+    32
+   ]
+  }
+ },
+ "remus": {
+  "src": {
+   "aeneid": [
+    17,
+    22
+   ]
+  }
+ },
+ "numitor": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    17,
+    26
+   ]
+  }
+ },
+ "procas": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    17
+   ]
+  }
+ },
+ "amulius": {
+  "src": {
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "sabines": {
+  "src": {
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "sabine-men": {
+  "src": {
+   "aeneid": [
+    20,
+    22
+   ]
+  }
+ },
+ "horatius-champion": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "catillus": {
+  "src": {
+   "aeneid": [
+    20,
+    30
+   ]
+  }
+ },
+ "coras": {
+  "src": {
+   "aeneid": [
+    20,
+    29
+   ]
+  }
+ },
+ "ancus-martius": {
+  "src": {
+   "aeneid": [
+    17
+   ]
+  }
+ },
+ "horatius-myth": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "tullus-hostilius": {
+  "src": {
+   "aeneid": [
+    17
+   ]
+  }
+ },
+ "echidna": {
+  "src": {
+   "morford": [
+    3
+   ],
+   "guide": [
+    9
+   ]
+  }
+ },
+ "mount-nysa": {
+  "src": {
+   "csk": [
+    29
+   ]
+  }
+ },
+ "birth-of-dionysus": {
+  "src": {
+   "csk": [
+    29
+   ]
+  }
+ },
+ "dionysus-pirates": {
+  "src": {
+   "csk": [
+    31
+   ],
+   "ovid": [
+    8
+   ]
+  }
+ },
+ "zagreus": {
+  "src": {
+   "csk": [
+    30
+   ]
+  }
+ },
+ "apollo-coronis": {
+  "src": {
+   "csk": [
+    24
+   ],
+   "morford": [
+    3
+   ]
+  }
+ },
+ "birth-of-asclepius": {
+  "src": {
+   "csk": [
+    24
+   ],
+   "morford": [
+    3
+   ]
+  }
+ },
+ "dionysus": {
+  "src": {
+   "csk": [
+    29,
+    30,
+    31
+   ],
+   "guide": [
+    1
+   ]
+  }
+ },
+ "icarius": {
+  "src": {
+   "csk": [
+    29,
+    30,
+    31
+   ],
+   "guide": [
+    1
+   ]
+  }
+ },
+ "nysa": {
+  "src": {
+   "csk": [
+    29,
+    30,
+    31
+   ],
+   "guide": [
+    1
+   ]
+  }
+ },
+ "hebe": {
+  "src": {
+   "csk": [
+    9
+   ]
+  }
+ },
+ "pan": {
+  "src": {
+   "csk": [
+    25,
+    31,
+    32
+   ]
+  }
+ },
+ "asclepius": {
+  "src": {
+   "csk": [
+    24
+   ]
+  }
+ },
+ "jupiter": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    3,
+    8
+   ],
+   "aeneid": [
+    1,
+    2
+   ]
+  }
+ },
+ "juno": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    1,
+    4,
+    12
+   ]
+  }
+ },
+ "neptune": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    1,
+    5,
+    7
+   ]
+  }
+ },
+ "pluto": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ]
+  }
+ },
+ "ceres": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    2
+   ]
+  }
+ },
+ "vesta": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    2
+   ]
+  }
+ },
+ "mars": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    7
+   ]
+  }
+ },
+ "vulcan": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    8,
+    22
+   ]
+  }
+ },
+ "venus": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8,
+    14
+   ],
+   "aeneid": [
+    1,
+    8
+   ]
+  }
+ },
+ "minerva": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8,
+    12
+   ],
+   "aeneid": [
+    2
+   ]
+  }
+ },
+ "mercury": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    4
+   ]
+  }
+ },
+ "bacchus": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    29,
+    31
+   ]
+  }
+ },
+ "diana": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    8
+   ],
+   "aeneid": [
+    11
+   ]
+  }
+ },
+ "proserpina": {
+  "src": {
+   "guide": [
+    1
+   ],
+   "csk": [
+    14
+   ],
+   "aeneid": [
+    6
+   ]
+  }
+ },
+ "saturn": {
+  "src": {
+   "csk": [
+    3
+   ],
+   "aeneid": [
+    18,
+    22
+   ]
+  }
+ },
+ "electra-pleiad": {
+  "src": {
+   "morford": [
+    8
+   ],
+   "csk": [
+    19
+   ]
+  }
+ },
+ "tyrrhenian-pirates": {
+  "src": {
+   "csk": [
+    31
+   ]
+  }
+ },
+ "tegea": {
+  "src": {
+   "morford": [
+    14
+   ]
+  }
+ },
+ "chiron": {
+  "src": {
+   "morford": [
+    2
+   ],
+   "csk": [
+    40,
+    48,
+    49
+   ]
+  }
+ },
+ "idas-marpessa": {
+  "src": {
+   "csk": [
+    23
+   ]
+  }
+ },
+ "marpessa": {
+  "src": {
+   "csk": [
+    23
+   ]
+  }
+ },
+ "auge": {
+  "src": {
+   "csk": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "guide": [
+    4
+   ],
+   "labors": [
+    1
+   ],
+   "hercules": [
+    2
+   ]
+  }
+ },
+ "herakles": {
+  "src": {
+   "csk": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "guide": [
+    4
+   ],
+   "labors": [
+    1
+   ],
+   "hercules": [
+    2
+   ]
+  }
+ },
+ "telephus": {
+  "src": {
+   "csk": [
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "guide": [
+    4
+   ],
+   "labors": [
+    1
+   ],
+   "hercules": [
+    2
+   ]
+  }
+ },
+ "carthage": {
+  "src": {
+   "aeneid": [
+    1,
+    3,
+    4
+   ]
+  }
+ },
+ "aeneid-book-1": {
+  "src": {
+   "aeneid": [
+    1,
+    2
+   ]
+  }
+ },
+ "ilioneus": {
+  "src": {
+   "aeneid": [
+    1,
+    2
+   ]
+  }
+ },
+ "dido": {
+  "src": {
+   "aeneid": [
+    1,
+    3,
+    4,
+    16
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "sychaeus": {
+  "src": {
+   "aeneid": [
+    1,
+    3
+   ]
+  }
+ },
+ "pygmalion-tyre": {
+  "src": {
+   "aeneid": [
+    1,
+    3
+   ]
+  }
+ },
+ "rome": {
+  "src": {
+   "aeneid": [
+    21,
+    22
+   ],
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "janus": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "faunus": {
+  "src": {
+   "aeneid": [
+    18,
+    32
+   ]
+  }
+ },
+ "picus": {
+  "src": {
+   "aeneid": [
+    18
+   ],
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "picus-canens": {
+  "src": {
+   "ovid": [
+    30
+   ],
+   "aeneid": [
+    18
+   ]
+  }
+ },
+ "quirinus": {
+  "src": {
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "carmenta": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "egeria": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "aeneid": [
+    20
+   ]
+  }
+ },
+ "numa-pompilius": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "aeneid": [
+    20
+   ]
+  }
+ },
+ "lavinia": {
+  "src": {
+   "aeneid": [
+    17,
+    29,
+    31
+   ]
+  }
+ },
+ "latinius": {
+  "src": {
+   "aeneid": [
+    17,
+    18,
+    32
+   ]
+  }
+ },
+ "turnus": {
+  "src": {
+   "aeneid": [
+    18,
+    19,
+    28,
+    30
+   ]
+  }
+ },
+ "evander": {
+  "src": {
+   "aeneid": [
+    20,
+    21,
+    22
+   ]
+  }
+ },
+ "hyrtacus": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "nisus-trojan": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "remus-rutulian": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "rhamnes": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "sulmo": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "tagus": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "euryalus-trojan": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "opheltes": {
+  "src": {
+   "aeneid": [
+    23,
+    24
+   ]
+  }
+ },
+ "romulus-and-remus": {
+  "src": {
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "romulus": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "founding-of-rome": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "rape-of-the-sabine-women": {
+  "src": {
+   "aeneid": [
+    22,
+    30
+   ]
+  }
+ },
+ "hersilia": {
+  "src": {
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "cures": {
+  "src": {
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "titus-tatius": {
+  "src": {
+   "aeneid": [
+    22
+   ],
+   "ovid": [
+    31
+   ]
+  }
+ },
+ "tarpeia": {
+  "src": {
+   "aeneid": [
+    30
+   ],
+   "ovid": [
+    30
+   ]
+  }
+ },
+ "horatius": {
+  "src": {
+   "aeneid": [
+    22
+   ]
+  }
+ },
+ "latins": {
+  "src": {
+   "aeneid": [
+    17,
+    31
+   ]
+  }
+ },
+ "numa-egeria": {
+  "src": {
+   "ovid": [
+    31
+   ],
+   "aeneid": [
+    20
+   ]
+  }
+ }
+}

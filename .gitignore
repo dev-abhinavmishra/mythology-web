@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+
+# The textbook is the user file, not part of the repo (84 MB)
+Classical Mythology*.pdf
+
+# Study material folders on the user's disk (not part of the project)
+Advanced Myth Guides/
+Beginner Study Guides/
+Category Leader Stuff (Myth)/
+Heroes/
+Morford Worksheets/
+Past Tests and Results/
+Practice Questions/
+Quizlets/
+The Beginning and Other Deities/
+
+# Screenshots made by the browser checks (not shipped)
+screenshots/
+
+# Extracted text copies and scan dumps (not part of the project)
+.freebuff/extract/text_extra/
+.freebuff/extract/text/*_njcl_results.txt
+.freebuff/extract/book_candidates.json
+.freebuff/extract/outline_candidates.json

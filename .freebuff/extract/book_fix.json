@@ -1,0 +1,260 @@
+{
+ "restore": [
+  "aetolia",
+  "altaemenes",
+  "capitol",
+  "catreus",
+  "centaurus",
+  "crius",
+  "curiatii",
+  "dirce",
+  "eupalamus",
+  "fauna",
+  "faustulus",
+  "horatia",
+  "horatii",
+  "hyrieus",
+  "iphinoe",
+  "lavinium",
+  "marica",
+  "myrtilus",
+  "nycteis",
+  "pelopia",
+  "pisistratus",
+  "pylades",
+  "roma",
+  "tauris",
+  "thebe"
+ ],
+ "src_add": {
+  "aetolia": {
+   "book": [
+    568,
+    631
+   ]
+  },
+  "altaemenes": {
+   "book": [
+    592
+   ]
+  },
+  "capitol": {
+   "book": [
+    256,
+    649
+   ]
+  },
+  "catreus": {
+   "book": [
+    592
+   ]
+  },
+  "centaurus": {
+   "book": [
+    626
+   ]
+  },
+  "crius": {
+   "book": [
+    73,
+    75
+   ]
+  },
+  "curiatii": {
+   "book": [
+    681,
+    682
+   ]
+  },
+  "dirce": {
+   "book": [
+    295,
+    401
+   ]
+  },
+  "eupalamus": {
+   "book": [
+    572
+   ]
+  },
+  "fauna": {
+   "book": [
+    657
+   ]
+  },
+  "faustulus": {
+   "book": [
+    676,
+    680
+   ]
+  },
+  "horatia": {
+   "book": [
+    681
+   ]
+  },
+  "horatii": {
+   "book": [
+    681,
+    682
+   ]
+  },
+  "hyrieus": {
+   "book": [
+    631
+   ]
+  },
+  "iphinoe": {
+   "book": [
+    630
+   ]
+  },
+  "lavinium": {
+   "book": [
+    654,
+    669
+   ]
+  },
+  "marica": {
+   "book": [
+    657
+   ]
+  },
+  "myrtilus": {
+   "book": [
+    430,
+    431
+   ]
+  },
+  "nycteis": {
+   "book": [
+    403,
+    404
+   ]
+  },
+  "pelopia": {
+   "book": [
+    429,
+    431
+   ]
+  },
+  "pisistratus": {
+   "book": [
+    594
+   ]
+  },
+  "pylades": {
+   "book": [
+    439,
+    440
+   ]
+  },
+  "roma": {
+   "book": [
+    659,
+    676
+   ]
+  },
+  "tauris": {
+   "book": [
+    274,
+    438
+   ]
+  },
+  "thebe": {
+   "book": [
+    73,
+    266
+   ]
+  }
+ },
+ "corrections": {
+  "scylla": {
+   "add": {
+    "parents": [
+     "hecate"
+    ]
+   },
+   "also_add": [
+    [
+     "book",
+     171,
+     "Morford & Lenardon, ch. 7 (Poseidon, Sea Deities), p. 164: Scylla is 'the daughter of Phorcys and Hecate'; the entry named only Phorcys, so Hecate is added as her mother."
+    ]
+   ]
+  },
+  "laocoon": {
+   "add": {
+    "parents": [
+     "antenor"
+    ]
+   },
+   "also_add": [
+    [
+     "book",
+     498,
+     "Morford & Lenardon, ch. 19 (The Trojan Saga), p. 475: 'Laocoon, son of Antenor and priest of Apollo' hurled his spear at the Wooden Horse. The entry had no parent; Antenor is added as his father."
+    ]
+   ]
+  },
+  "clymene": {
+   "add": {
+    "children": [
+     "atalanta"
+    ]
+   },
+   "also_add": [
+    [
+     "book",
+     630,
+     "Morford & Lenardon, ch. 25 (Local Heroes), p. 607: the mother of Atalanta 'by Iasus'. The entry listed only her sons by Iapetus, so Atalanta is added as her child."
+    ]
+   ]
+  },
+  "erginus": {
+   "add": {
+    "children": [
+     "trophonius"
+    ]
+   },
+   "also_add": [
+    [
+     "book",
+     631,
+     "Morford & Lenardon, ch. 25 (Local Heroes), p. 608: Trophonius and his brother Agamedes were 'sons of Erginus of Orchomenus'. The entry described only his wars with Thebes; Trophonius is added as his child."
+    ]
+   ]
+  },
+  "atalanta": {
+   "add": {},
+   "also_add": [
+    [
+     "book",
+     631,
+     "Morford & Lenardon, ch. 25 (Local Heroes), pp. 608, 612: the Boeotian version makes Atalanta the daughter of King Schoeneus, and the Arcadian version the daughter of Iasus (by Clymene). The entry keeps Iasus as father and now notes both."
+    ]
+   ]
+  },
+  "crius": {
+   "add": {
+    "parents": [
+     "uranus",
+     "gaia"
+    ]
+   }
+  },
+  "semele": {
+   "add": {},
+   "aka_add": [
+    "Thyone"
+   ],
+   "also_add": [
+    [
+     "book",
+     310,
+     "Morford & Lenardon, ch. 13 (Dionysus), p. 287: Semele is 'whom indeed they call Thyone' after Dionysus brought her from the dead; the name is added as an alias (see also p. 290)."
+    ]
+   ]
+  }
+ }
+}

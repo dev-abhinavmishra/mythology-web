@@ -1,0 +1,131 @@
+{
+ "artemis": {
+  "at": [
+   "olympus",
+   "delos",
+   "ephesus"
+  ]
+ },
+ "zeus": {
+  "at": [
+   "olympus",
+   "dodona",
+   "olympia"
+  ]
+ },
+ "hera": {
+  "at": [
+   "olympus",
+   "argos"
+  ]
+ },
+ "athena": {
+  "at": [
+   "olympus",
+   "athens"
+  ]
+ },
+ "apollo": {
+  "at": [
+   "olympus",
+   "delphi",
+   "delos"
+  ]
+ },
+ "poseidon": {
+  "at": [
+   "olympus",
+   "athens"
+  ]
+ },
+ "hades": {
+  "at": [
+   "underworld",
+   "tartarus",
+   "olympus"
+  ]
+ },
+ "herakles": {
+  "at": [
+   "thebes",
+   "tiryns",
+   "trachis",
+   "mount-oeta",
+   "olympus"
+  ]
+ },
+ "odysseus": {
+  "at": [
+   "ithaca",
+   "troy",
+   "aeaea",
+   "ogygia",
+   "scheria",
+   "underworld"
+  ]
+ },
+ "judgment-of-the-dead": {
+  "setting": [
+   "underworld",
+   "tartarus",
+   "elysium",
+   "styx",
+   "acheron",
+   "cocytus",
+   "phlegethon",
+   "lethe"
+  ]
+ },
+ "aeneid-book-6": {
+  "setting": [
+   "cumae",
+   "lake-avernus",
+   "underworld",
+   "elysium",
+   "styx",
+   "acheron",
+   "field-of-mourning"
+  ]
+ },
+ "returns": {
+  "setting": [
+   "mycenae",
+   "sparta",
+   "pylos",
+   "ithaca",
+   "egypt",
+   "euboea",
+   "troy"
+  ]
+ },
+ "aeneas": {
+  "at": [
+   "troy",
+   "carthage",
+   "latium",
+   "lavinium",
+   "numicius",
+   "underworld"
+  ]
+ },
+ "helen": {
+  "at": [
+   "sparta",
+   "troy",
+   "eurotas"
+  ]
+ },
+ "trojan-war": {
+  "setting": [
+   "troy",
+   "aulis",
+   "scamander",
+   "simois"
+  ]
+ },
+ "herakles-troy": {
+  "setting": [
+   "troy"
+  ]
+ }
+}

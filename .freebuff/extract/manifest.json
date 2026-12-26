@@ -1,0 +1,398 @@
+{
+  "pdfs": [
+    {
+      "name": "Aeneid with Nikhil Ranjan.pdf",
+      "rel": "Advanced Myth Guides/Aeneid with Nikhil Ranjan.pdf",
+      "slug": "aeneid_with_nikhil_ranjan",
+      "pages": 33,
+      "chars": 69011,
+      "empty_pages": []
+    },
+    {
+      "name": "Copy of CSK - Morford Mythology Outline.pdf",
+      "rel": "Advanced Myth Guides/Copy of CSK - Morford Mythology Outline.pdf",
+      "slug": "copy_of_csk_morford_mythology_outline",
+      "pages": 62,
+      "chars": 190188,
+      "empty_pages": []
+    },
+    {
+      "name": "Dante_s Ovid Outline.pdf",
+      "rel": "Advanced Myth Guides/Dante_s Ovid Outline.pdf",
+      "slug": "dante_s_ovid_outline",
+      "pages": 32,
+      "chars": 127463,
+      "empty_pages": []
+    },
+    {
+      "name": "Iliad with Nikhil.pdf",
+      "rel": "Advanced Myth Guides/Iliad with Nikhil.pdf",
+      "slug": "iliad_with_nikhil",
+      "pages": 31,
+      "chars": 107007,
+      "empty_pages": []
+    },
+    {
+      "name": "Morford Outline.pdf",
+      "rel": "Advanced Myth Guides/Morford Outline.pdf",
+      "slug": "morford_outline",
+      "pages": 15,
+      "chars": 43807,
+      "empty_pages": []
+    },
+    {
+      "name": "Odyssey with Nikhil Ranjan.pdf",
+      "rel": "Advanced Myth Guides/Odyssey with Nikhil Ranjan.pdf",
+      "slug": "odyssey_with_nikhil_ranjan",
+      "pages": 26,
+      "chars": 57308,
+      "empty_pages": []
+    },
+    {
+      "name": "myth_study_guide.pdf",
+      "rel": "Beginner Study Guides/myth_study_guide.pdf",
+      "slug": "myth_study_guide",
+      "pages": 9,
+      "chars": 12899,
+      "empty_pages": []
+    },
+    {
+      "name": "Classical Mythology – Morford and Lenardon 7th Ed.pdf",
+      "rel": "Classical Mythology – Morford and Lenardon 7th Ed.pdf",
+      "slug": "classical_mythology_morford_and_lenardon_7th_ed",
+      "pages": 832,
+      "chars": 2242595,
+      "empty_pages": [
+        1,
+        5,
+        17,
+        18,
+        19,
+        21,
+        88,
+        119,
+        248,
+        270,
+        393,
+        645,
+        687,
+        689,
+        832
+      ]
+    },
+    {
+      "name": "Copy of Copy of Jason and the Argonauts.pdf",
+      "rel": "Heroes/Copy of Copy of Jason and the Argonauts.pdf",
+      "slug": "copy_of_copy_of_jason_and_the_argonauts",
+      "pages": 13,
+      "chars": 11446,
+      "empty_pages": []
+    },
+    {
+      "name": "Copy of Hercules.pdf",
+      "rel": "Heroes/Copy of Hercules.pdf",
+      "slug": "copy_of_hercules",
+      "pages": 17,
+      "chars": 12375,
+      "empty_pages": []
+    },
+    {
+      "name": "Copy of The 12 Labors of Hercules.pdf",
+      "rel": "Heroes/Copy of The 12 Labors of Hercules.pdf",
+      "slug": "copy_of_the_12_labors_of_hercules",
+      "pages": 20,
+      "chars": 21440,
+      "empty_pages": []
+    },
+    {
+      "name": "2022 NJCL Results.pdf",
+      "rel": "Past Tests and Results/2022 NJCL Results.pdf",
+      "slug": "2022_njcl_results",
+      "pages": 182,
+      "chars": 205376,
+      "empty_pages": []
+    },
+    {
+      "name": "2023 NJCL Results.pdf",
+      "rel": "Past Tests and Results/2023 NJCL Results.pdf",
+      "slug": "2023_njcl_results",
+      "pages": 380,
+      "chars": 333547,
+      "empty_pages": []
+    },
+    {
+      "name": "2024 NJCL Results.pdf",
+      "rel": "Past Tests and Results/2024 NJCL Results.pdf",
+      "slug": "2024_njcl_results",
+      "pages": 201,
+      "chars": 253121,
+      "empty_pages": []
+    },
+    {
+      "name": "2025 NJCL Results.pdf",
+      "rel": "Past Tests and Results/2025 NJCL Results.pdf",
+      "slug": "2025_njcl_results",
+      "pages": 164,
+      "chars": 211119,
+      "empty_pages": []
+    },
+    {
+      "name": "Copy of Ages of Man.pdf",
+      "rel": "The Beginning and Other Deities/Copy of Ages of Man.pdf",
+      "slug": "copy_of_ages_of_man",
+      "pages": 5,
+      "chars": 1110,
+      "empty_pages": [
+        1
+      ]
+    },
+    {
+      "name": "Morford Worksheets (Old and New Edition Notes)",
+      "rel": "Morford Worksheets",
+      "slug": "morford_chapter_notes",
+      "pages": 24,
+      "chars": 149423,
+      "empty_pages": []
+    }
+  ],
+  "extra": [
+    {
+      "name": "Aeneid with Nikhil Ranjan.docx",
+      "rel": "Advanced Myth Guides/Aeneid with Nikhil Ranjan.docx",
+      "slug": "aeneid_with_nikhil_ranjan",
+      "ext": ".docx",
+      "chars": 65208
+    },
+    {
+      "name": "Copy of James Greenwald_s myth list.docx",
+      "rel": "Advanced Myth Guides/Copy of James Greenwald_s myth list.docx",
+      "slug": "copy_of_james_greenwald_s_myth_list",
+      "ext": ".docx",
+      "chars": 73548
+    },
+    {
+      "name": "Iliad with Nikhil.docx",
+      "rel": "Advanced Myth Guides/Iliad with Nikhil.docx",
+      "slug": "iliad_with_nikhil",
+      "ext": ".docx",
+      "chars": 107912
+    },
+    {
+      "name": "Myth Morford Novice Outline (AMOL).docx",
+      "rel": "Advanced Myth Guides/Myth Morford Novice Outline (AMOL).docx",
+      "slug": "myth_morford_novice_outline_amol",
+      "ext": ".docx",
+      "chars": 36
+    },
+    {
+      "name": "Odyssey with Nikhil Ranjan.docx",
+      "rel": "Advanced Myth Guides/Odyssey with Nikhil Ranjan.docx",
+      "slug": "odyssey_with_nikhil_ranjan",
+      "ext": ".docx",
+      "chars": 54343
+    },
+    {
+      "name": "CSK - Mythology Summary.docx",
+      "rel": "Beginner Study Guides/CSK - Mythology Summary.docx",
+      "slug": "csk_mythology_summary",
+      "ext": ".docx",
+      "chars": 18585
+    },
+    {
+      "name": "MYTHOLOGY ULTIMATE PACKET.docx",
+      "rel": "Beginner Study Guides/MYTHOLOGY ULTIMATE PACKET.docx",
+      "slug": "mythology_ultimate_packet",
+      "ext": ".docx",
+      "chars": 3349
+    },
+    {
+      "name": "Syllabus.xlsx",
+      "rel": "Category Leader Stuff (Myth)/Syllabus.xlsx",
+      "slug": "syllabus",
+      "ext": ".xlsx",
+      "chars": 2877
+    },
+    {
+      "name": "Copy of Aeneas and Odysseus.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Aeneas and Odysseus.docx",
+      "slug": "copy_of_aeneas_and_odysseus",
+      "ext": ".docx",
+      "chars": 13434
+    },
+    {
+      "name": "Copy of Morford  11 and 12.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  11 and 12.docx",
+      "slug": "copy_of_morford_11_and_12",
+      "ext": ".docx",
+      "chars": 8609
+    },
+    {
+      "name": "Copy of Morford  18.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  18.docx",
+      "slug": "copy_of_morford_18",
+      "ext": ".docx",
+      "chars": 11401
+    },
+    {
+      "name": "Copy of Morford  19.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  19.docx",
+      "slug": "copy_of_morford_19",
+      "ext": ".docx",
+      "chars": 8237
+    },
+    {
+      "name": "Copy of Morford  20.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  20.docx",
+      "slug": "copy_of_morford_20",
+      "ext": ".docx",
+      "chars": 22006
+    },
+    {
+      "name": "Copy of Morford  21.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  21.docx",
+      "slug": "copy_of_morford_21",
+      "ext": ".docx",
+      "chars": 19621
+    },
+    {
+      "name": "Copy of Morford  3.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  3.docx",
+      "slug": "copy_of_morford_3",
+      "ext": ".docx",
+      "chars": 2150
+    },
+    {
+      "name": "Copy of Morford  5 and 6.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford  5 and 6.docx",
+      "slug": "copy_of_morford_5_and_6",
+      "ext": ".docx",
+      "chars": 8055
+    },
+    {
+      "name": "Copy of Morford 1.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford 1.docx",
+      "slug": "copy_of_morford_1",
+      "ext": ".docx",
+      "chars": 2074
+    },
+    {
+      "name": "Copy of Morford 24 Roman mythology and legends.docx",
+      "rel": "Morford Worksheets/New Edition Notes/Copy of Morford 24 Roman mythology and legends.docx",
+      "slug": "copy_of_morford_24_roman_mythology_and_legends",
+      "ext": ".docx",
+      "chars": 13121
+    },
+    {
+      "name": "Copy of Morford  Chapter 18.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford  Chapter 18.doc.docx",
+      "slug": "copy_of_morford_chapter_18_doc",
+      "ext": ".docx",
+      "chars": 5852
+    },
+    {
+      "name": "Copy of Morford Chapter 1.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 1.doc.docx",
+      "slug": "copy_of_morford_chapter_1_doc",
+      "ext": ".docx",
+      "chars": 2281
+    },
+    {
+      "name": "Copy of Morford Chapter 15.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 15.doc.docx",
+      "slug": "copy_of_morford_chapter_15_doc",
+      "ext": ".docx",
+      "chars": 5791
+    },
+    {
+      "name": "Copy of Morford Chapter 16.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 16.doc.docx",
+      "slug": "copy_of_morford_chapter_16_doc",
+      "ext": ".docx",
+      "chars": 1565
+    },
+    {
+      "name": "Copy of Morford Chapter 17 Trojan.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 17 Trojan.doc.docx",
+      "slug": "copy_of_morford_chapter_17_trojan_doc",
+      "ext": ".docx",
+      "chars": 12331
+    },
+    {
+      "name": "Copy of Morford Chapter 2.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 2.doc.docx",
+      "slug": "copy_of_morford_chapter_2_doc",
+      "ext": ".docx",
+      "chars": 4005
+    },
+    {
+      "name": "Copy of Morford Chapter 3.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 3.doc.docx",
+      "slug": "copy_of_morford_chapter_3_doc",
+      "ext": ".docx",
+      "chars": 2321
+    },
+    {
+      "name": "Copy of Morford Chapter 4.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 4.doc.docx",
+      "slug": "copy_of_morford_chapter_4_doc",
+      "ext": ".docx",
+      "chars": 1310
+    },
+    {
+      "name": "Copy of Morford Chapter 5 and 6.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapter 5 and 6.doc.docx",
+      "slug": "copy_of_morford_chapter_5_and_6_doc",
+      "ext": ".docx",
+      "chars": 4170
+    },
+    {
+      "name": "Copy of Morford Chapters 13 and 14.doc.docx",
+      "rel": "Morford Worksheets/Old Edition Notes/Copy of Morford Chapters 13 and 14.doc.docx",
+      "slug": "copy_of_morford_chapters_13_and_14_doc",
+      "ext": ".docx",
+      "chars": 4927
+    },
+    {
+      "name": "Past Tests and Results Mythology.docx",
+      "rel": "Past Tests and Results/Past Tests and Results Mythology.docx",
+      "slug": "past_tests_and_results_mythology",
+      "ext": ".docx",
+      "chars": 1537
+    },
+    {
+      "name": "CSK - Morford Mythology Study Questions.xlsx",
+      "rel": "Practice Questions/CSK - Morford Mythology Study Questions.xlsx",
+      "slug": "csk_morford_mythology_study_questions",
+      "ext": ".xlsx",
+      "chars": 165194
+    },
+    {
+      "name": "Myth Quizlets.docx",
+      "rel": "Quizlets/Myth Quizlets.docx",
+      "slug": "myth_quizlets",
+      "ext": ".docx",
+      "chars": 1014
+    },
+    {
+      "name": "The 9 Muses.pptx",
+      "rel": "The Beginning and Other Deities/The 9 Muses.pptx",
+      "slug": "the_9_muses",
+      "ext": ".pptx",
+      "chars": 1370
+    },
+    {
+      "name": "The Major Gods.pptx",
+      "rel": "The Beginning and Other Deities/The Major Gods.pptx",
+      "slug": "the_major_gods",
+      "ext": ".pptx",
+      "chars": 6449
+    },
+    {
+      "name": "Theogony 3.0.pptx",
+      "rel": "The Beginning and Other Deities/Theogony 3.0.pptx",
+      "slug": "theogony_3_0",
+      "ext": ".pptx",
+      "chars": 4330
+    }
+  ]
+}
