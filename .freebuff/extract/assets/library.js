@@ -414,6 +414,7 @@
       (m.note ? '<p class="thin-note"><b>Depth note:</b> ' + esc(m.note) + '</p>' : '') +
       '<div class="study-note reader-note"><h3 class="tag-label">Study note from the sources</h3>' +
       '<p class="desc">' + esc(e.desc || '') + '</p>' + alsoHTML(e) + '</div>' +
+      M.bookHTML(m) +
       '<p class="small muted notes-off-hint">Study notes are hidden. Use the Study notes button in the top bar to show them.</p>' +
       '</article>' +
       '<aside class="reader-side" aria-label="Cast, places, terms, sources and variants">' +
@@ -509,6 +510,7 @@
       (other.length ? '<p class="small muted">Also called: ' + esc(other.join(', ')) + '</p>' : '') +
       '<p class="fig-kind small muted">' + label + '</p>' +
       '<div class="study-note"><h3 class="tag-label">Study note from the sources</h3><p class="desc">' + esc(e.desc || '') + '</p>' + alsoHTML(e) + '</div>' +
+      M.bookHTML(e) +
       '<p class="small muted notes-off-hint">Study notes are hidden. Use the Study notes button in the top bar to show them.</p>' +
       '<div class="reader-actions"><a class="btn" href="#around=' + enc(key) + '">See this figure in the cast web &rarr;</a></div>' +
       '<div class="fig-actions">' +

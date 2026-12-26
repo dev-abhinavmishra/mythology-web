@@ -223,6 +223,11 @@ select.ctl {
 .more-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
 .more-chips summary { cursor: pointer; color: var(--gold-hi); min-height: 36px; display: inline-flex; align-items: center; font-weight: 600; }
 .quote { border-left: 2px solid var(--gold-deep); padding: 4px 0 4px 12px; margin: 8px 0; color: var(--ink-soft); font-size: 14px; }
+.book-detail { margin: 12px 0 4px; padding: 10px 12px; border-left: 2px solid var(--gold-deep); background: rgba(7, 17, 27, 0.32); border-radius: 0 8px 8px 0; }
+.book-detail .tag-label { display: block; margin-bottom: 6px; }
+.bd-para { margin: 0 0 10px; color: var(--ink-soft); font-size: 14px; line-height: 1.55; }
+.bd-para:last-child { margin-bottom: 0; }
+.bd-cite { display: block; font-style: normal; color: var(--faint); font-size: 12px; margin-top: 3px; }
 .quote cite { display: block; font-style: normal; color: var(--faint); font-size: 12px; margin-top: 4px; }
 .src-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .src-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 8px; background: rgba(7, 17, 27, 0.55); border: 1px solid var(--line); font-size: 12px; color: var(--ink-soft); }

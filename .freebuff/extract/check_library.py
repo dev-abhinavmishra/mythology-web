@@ -192,6 +192,10 @@ def run(width, label, p):
     check(f"{label}: reader lists sources with chapters", "ch. 16" in page.inner_text(".reader-side"), page.inner_text(".reader-side")[-220:].replace("\n", " "))
     check(f"{label}: reader has variants and notes", page.locator(".variant-item").count() >= 1, page.locator(".variant-item").count())
     check(f"{label}: reader has study note", page.locator(".reader-note .desc").count() == 1 and len(page.inner_text(".reader-note .desc")) > 40)
+    bd = page.locator(".story .book-detail")
+    bdt = bd.inner_text() if bd.count() else ""
+    check(f"{label}: reader shows book detail with chapter and page", bd.count() == 1 and bd.locator(".bd-para").count() >= 1 and "Morford and Lenardon, Classical Mythology, 7th ed., ch." in bdt and ", p. " in bdt, bdt[:160].replace("\n", " "))
+    check(f"{label}: reader sources list the book", "Morford & Lenardon, Classical Mythology (7th ed.)" in page.inner_text(".reader-side .src-list"), page.inner_text(".reader-side .src-list")[:160])
     nxt = page.locator(".reader-next .next-card").first.inner_text()
     check(f"{label}: reader shows next myth in cycle", "Second Labor" in nxt, nxt.replace("\n", " / ")[:80])
     check(f"{label}: reader shows related myths and figure chips", page.locator(".next-col").count() == 3 and page.locator(".reader-next .chip-link").count() >= 3)
@@ -213,6 +217,9 @@ def run(width, label, p):
     page.wait_for_timeout(600)
     check(f"{label}: inline link opens a figure page", lib(page, "l.state().view") == "figure" and lk_href.startswith("#f="), lib(page, "l.state().view"))
     check(f"{label}: figure page has title and study note", page.locator("#figure-title").count() == 1 and page.locator(".fig-main .study-note .desc").count() == 1)
+    fbd = page.locator(".fig-main .book-detail")
+    fbdt = fbd.inner_text() if fbd.count() else ""
+    check(f"{label}: figure page shows book detail with chapter and page", fbd.locator(".bd-para").count() >= 1 and "Morford and Lenardon, Classical Mythology, 7th ed., ch." in fbdt, fbdt[:160].replace("\n", " "))
     check(f"{label}: figure page lists myths with roles", page.locator(".fig-myth").count() >= 1 and page.locator(".fig-myth .fm-role").count() >= 1,
           page.locator(".fig-myth").count())
     check(f"{label}: figure page has family", page.locator(".fig-side .rel-group").count() >= 1, page.locator(".fig-side .rel-group").count())
@@ -226,6 +233,8 @@ def run(width, label, p):
     title = page.inner_text("#figure-title")
     check(f"{label}: Athena figure page shows Greek and Roman names", title == "Athena (Minerva)", title)
     check(f"{label}: Athena figure page has myths", page.locator(".fig-myth").count() >= 10, page.locator(".fig-myth").count())
+    abd = page.locator(".fig-main .book-detail .bd-para").count()
+    check(f"{label}: Athena figure page has book paragraphs and a book source chip", abd >= 1 and page.locator('.fig-side .src-chip:has-text("Morford & Lenardon, Classical Mythology (7th ed.)")').count() == 1, {"paragraphs": abd})
     check(f"{label}: figure page links to cast web", page.locator('.fig-main a[href="#around=athena"]').count() == 1)
 
     # a figure page opened for a myth key goes to the reader
@@ -322,6 +331,7 @@ def run(width, label, p):
     # timeline views live in the same page
     tl = page.locator('footer a[href="#timeline"]').count()
     check(f"{label}: timeline linked from the top nav and the footer", tl == 1 and page.locator('.top-nav a[href="#timeline"]').count() == 1)
+    check(f"{label}: footer credits Morford and Lenardon", "Morford and Lenardon, Classical Mythology (7th ed.)" in page.inner_text("footer"), page.inner_text("footer")[:120])
     page.goto(url + "#lib")
     page.wait_for_timeout(800)
     page.click("#navTl")

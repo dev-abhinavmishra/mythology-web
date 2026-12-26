@@ -172,6 +172,15 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
       return b[1].length - a[1].length;
     });
   }
+  /* Book detail from Morford and Lenardon, Classical Mythology (7th ed.): one paragraph per passage, each with chapter and pages. */
+  function bookHTML(x) {
+    var bd = x && x.bd;
+    if (!bd || !bd.length) return '';
+    return '<section class="book-detail"><h3 class="tag-label">From Morford and Lenardon, Classical Mythology, 7th ed.</h3><p class="small muted bd-note">Short passages from the book, each with its chapter and page.</p>' + bd.map(function (p) {
+      var pages = p[1] === p[2] ? 'p. ' + p[1] : 'pp. ' + p[1] + '&ndash;' + p[2];
+      return '<p class="bd-para">' + esc(p[3]) + ' <cite class="bd-cite">Morford and Lenardon, Classical Mythology, 7th ed., ch. ' + p[0] + ', ' + pages + '</cite></p>';
+    }).join('') + '</section>';
+  }
   function detailHTML(e) {
     var aus = (e.also || []).map(function (a) {
       var s = SRC[a[0]];
@@ -188,7 +197,7 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
       }).join('');
       return '<section class="rel-group"><h3>' + esc(label) + ' <span class="count">' + keys.length + '</span></h3><div class="link-list">' + rows + '</div></section>';
     }).join('');
-    return '<div class="grab" aria-hidden="true"></div>' + '<div class="detail-head"><div><div class="badges"><span class="badge ' + e.type + '">' + shape(e.type) + esc(typeName(e.type)) + '</span><span class="badge phase">' + esc(phaseName(e.phase)) + '</span>' + '</div>' + '<h2 id="detail-title">' + esc(dispName(e)) + '</h2></div>' + '<button type="button" class="icon-btn close-x" data-close aria-label="Close details">&times;</button></div>' + (e.tag ? '<p class="tagline">' + esc(e.tag) + '</p>' : '') + (otherNames(e).length ? '<p class="small muted">Also called: ' + esc(otherNames(e).join(', ')) + '</p>' : '') + '<div class="study-note"><p class="desc">' + esc(e.desc) + '</p>' + (aus ? '<h3 class="tag-label" style="margin:14px 0 2px">More detail from the notes</h3>' + aus : '') + '</div>' + '<p class="small muted notes-off-hint">Study notes are hidden. Use the Study notes button to show them.</p>' + (e.domain ? '<p class="small"><span class="tag-label">Domain</span> ' + esc(e.domain) + '</p>' : '') + (e.group ? '<p class="small"><span class="tag-label">Group</span> ' + esc(e.group) + '</p>' : '') + groups + '<section class="rel-group"><h3>Sources <span class="count">' + Object.values(e.src).reduce(function (a, b) {
+    return '<div class="grab" aria-hidden="true"></div>' + '<div class="detail-head"><div><div class="badges"><span class="badge ' + e.type + '">' + shape(e.type) + esc(typeName(e.type)) + '</span><span class="badge phase">' + esc(phaseName(e.phase)) + '</span>' + '</div>' + '<h2 id="detail-title">' + esc(dispName(e)) + '</h2></div>' + '<button type="button" class="icon-btn close-x" data-close aria-label="Close details">&times;</button></div>' + (e.tag ? '<p class="tagline">' + esc(e.tag) + '</p>' : '') + (otherNames(e).length ? '<p class="small muted">Also called: ' + esc(otherNames(e).join(', ')) + '</p>' : '') + '<div class="study-note"><p class="desc">' + esc(e.desc) + '</p>' + (aus ? '<h3 class="tag-label" style="margin:14px 0 2px">More detail from the notes</h3>' + aus : '') + '</div>' + '<p class="small muted notes-off-hint">Study notes are hidden. Use the Study notes button to show them.</p>' + bookHTML(e) + (e.domain ? '<p class="small"><span class="tag-label">Domain</span> ' + esc(e.domain) + '</p>' : '') + (e.group ? '<p class="small"><span class="tag-label">Group</span> ' + esc(e.group) + '</p>' : '') + groups + '<section class="rel-group"><h3>Sources <span class="count">' + Object.values(e.src).reduce(function (a, b) {
       return a + b.length;
     }, 0) + ' pages</span></h3><div class="src-list">' + sourceChips(e) + '</div></section>' + '<div class="detail-nav"><button type="button" class="btn small ghost" data-close>Close</button></div>';
   }
@@ -391,6 +400,7 @@ function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" !=
     sourceChips: sourceChips,
     groupedLinks: groupedLinks,
     detailHTML: detailHTML,
+    bookHTML: bookHTML,
     renderDetail: renderDetail,
     wireDetail: wireDetail,
     makeSearch: makeSearch,

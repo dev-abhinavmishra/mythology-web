@@ -351,7 +351,8 @@ def main():
     footer = (
         '<footer style="max-width:1500px;margin:0 auto;padding:8px 20px 34px;color:var(--faint);font-size:13px">'
         '<div class="meander" style="opacity:.35;margin-bottom:12px" aria-hidden="true"></div>'
-        'Built from the Mythology study notes: ' + esc(', '.join(s["short"] for s in meta["sources"])) + '. '
+        'Built from <b>Morford and Lenardon, Classical Mythology (7th ed.)</b> and the Mythology study notes: ' + esc(', '.join(s["short"] for s in meta["sources"] if s["key"] != "book")) + '. '
+        'Every entry and myth page names the book chapter and page for the detail taken from it. '
         'This page is one self-contained file and makes no network requests. '
         f'{n_myths} myths in {n_cycles} cycles, {n_entries:,} entries, {n_links:,} links. '
         'The timeline, genealogy and connection views are part of this page: <a href="#timeline">open the timeline views &rarr;</a>'

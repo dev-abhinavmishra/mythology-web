@@ -114,6 +114,8 @@ def desktop(p, b):
 
     page.fill("#q", "zeus"); page.wait_for_timeout(300); page.keyboard.press("Enter"); page.wait_for_timeout(600)
     check("2D search opens Zeus", page.inner_text("#detail h2") == "Zeus (Jupiter)", page.inner_text("#detail h2"))
+    dbook = page.locator("#detail .book-detail")
+    check("web entry panel shows book detail with chapter and page", dbook.count() == 1 and dbook.locator(".bd-para").count() >= 1 and "Morford and Lenardon, Classical Mythology, 7th ed., ch." in dbook.inner_text(), dbook.inner_text()[:160].replace("\n", " ") if dbook.count() else "none")
     zsel = debug(page, "d.zoomRatio()")
     check("search zooms in and selects", debug(page, "d.sel()") == "zeus" and zsel > 1.2, round(zsel, 2))
 

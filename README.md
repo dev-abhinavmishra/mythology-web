@@ -17,8 +17,8 @@ page.
 | `mythology-web.html` | Small redirect page (Round 9): sends old links to `index.html`, keeping the address part after `#` (for example `mythology-web.html#web` goes to `index.html#web`). It holds no data. |
 | `mythology-timeline.html` | Small redirect page (Round 8, moved in Round 9): sends old links to the Timeline view in `index.html#timeline` (old tab hashes such as `#list` map to `#timeline=list`). It holds no data. |
 | `screenshots/` | Screenshots at 1440 and 390 wide for the library, myth reader, figure page, focused cast web, cast web 2D and 3D, and the timeline views. See the list at the end of this file. These stay on this computer; the GitHub repo does not hold them. |
-| `final.json` | All entries with type, phase, mythic order, description, short tagline, source pages, relation fields, `romanName` where a Roman name exists, and importance (`imp`, `rank`, `mentions`). |
-| `myths.json` | The 176 myth retellings (Round 5, extended in Round 6). For each myth: cycle, hook, lead figures, numbered sections (with `[[entry key]]` links inline), cast with roles, key places, key terms, sourced variants, a depth note when the sources are thin, and the citations (source, pages, CSK chapter). Built by `build_myths.py` from `.freebuff/extract/myths/*.py`. |
+| `final.json` | All entries with type, phase, mythic order, description, short tagline, source pages, relation fields, `romanName` where a Roman name exists, importance (`imp`, `rank`, `mentions`), and Round 10 `bd`: short passages from Morford & Lenardon, Classical Mythology (7th ed.), each with chapter and PDF pages (`src.book` lists the same pages). |
+| `myths.json` | The 176 myth retellings (Round 5, extended in Round 6). For each myth: cycle, hook, lead figures, numbered sections (with `[[entry key]]` links inline), cast with roles, key places, key terms, sourced variants, a depth note when the sources are thin, and the citations (source, pages, CSK chapter). Built by `build_myths.py` from `.freebuff/extract/myths/*.py`; `build_book_notes.py` adds the Round 10 `bd` passages from the textbook and the book citation to every myth. |
 | `links.json` | The link graph: typed links, relation labels and link statistics. |
 | `README.md` | This file: what was built, the extraction report, importance, performance numbers, and how to rebuild. |
 | `TIMELINE.md` | How the mythic order works and what each of the seven views of the Timeline view (`#timeline`) shows. |
@@ -48,6 +48,29 @@ has **176 myths** (4 new retellings: Pyramus and Thisbe, Baucis and Philemon, He
 in Roman legend The Rape of Lucretia). See the Round 6 section below and `morford_coverage.md`.
 
 Round 5 adds `myths.json` (see below) and the three views built from it.
+
+## Round 10 — book detail and book citations from Morford and Lenardon
+
+The page now shows what the textbook says, with the book named at the point of use.
+
+- **`build_book_notes.py`** (new build step) reads the extracted text of *Classical Mythology*, 7th ed.
+  (832 PDF pages, 28 chapters) and gives every entry and every myth 1–3 short passages from the book.
+  For each passage it stores the chapter, the PDF page range and the text. Entries get them in
+  `final.json` as `bd` (list of `[chapter, first_page, last_page, text]`); myths get the same
+  `bd` in `myths.json`, and the book pages go into the myth's `citations` list as
+  `{"key": "book"}`. The same pages are added to the entry's `src.book`.
+- **Where it shows.** The cast-web and timeline entry panels, the figure pages and the myth reader
+  all show a **From Morford and Lenardon, Classical Mythology, 7th ed.** section with one short
+  paragraph per passage, and under each paragraph its citation
+  ("Morford and Lenardon, Classical Mythology, 7th ed., ch. 8, p. 176"). The Sources list and the
+  source chip on every page now name the book with its pages. The footer reads "Built from
+  Morford and Lenardon, Classical Mythology (7th ed.) and the Mythology study notes: …".
+- **Coverage after the build:** 1,064 of 1,374 entries have book detail (1,886 passages, 257 kB of
+  text, 616 book pages cited) and 176 of 176 myths have it (348 passages, 56 kB of text). The other
+  310 entries do not appear in the book text (they come from the study outlines only), so they keep
+  their notes detail and notes sources. The passages are quoted from the book as printed, chosen by
+  name, chapter and how much the page talks about the name; they are not rewritten. The page file is
+  now 1,958 KB (2,004,754 B), up from 1,576 KB in Round 9.
 
 ## Round 9 — the page is `index.html`, and dot size shows importance clearly
 
@@ -635,13 +658,16 @@ python .freebuff/extract/build_all.py
    `mentions` to `final.json`; writes `.freebuff/extract/importance.json`.
 4. `build_myths.py` — merges `.freebuff/extract/myths/*.py`, checks every link, key and citation,
    writes `myths.json`.
-5. `build_web_page.py` — writes `index.html` (library, reader, figure pages, cast web, and
+5. `build_book_notes.py` — Round 10: reads the extracted Morford & Lenardon textbook text and adds
+   `bd` (short book passages with chapter and PDF pages) to entries in `final.json` and to myths in
+   `myths.json`; adds the cited pages to `src.book` and to the myth citations.
+6. `build_web_page.py` — writes `index.html` (library, reader, figure pages, cast web, and
    the timeline views; Round 8).
-6. `check_pages.py` — checks JS syntax with Node, parses every inline script (the web page, all
+7. `check_pages.py` — checks JS syntax with Node, parses every inline script (the web page, all
    seven scripts, and the redirect page) as strict ES5 with acorn (`ecmaVersion: 5`), and checks
    for external URLs. This is the ES5 check. `tools/es5check.js` runs acorn (MIT, vendored at
    `tools/acorn.js`).
-7. `verify.py` — checks sources, pages, keywords, and links.
+8. `verify.py` — checks sources, pages, keywords, and links.
 
 `mythology-timeline.html` is a static redirect page (Round 8); no build step writes it.
 
